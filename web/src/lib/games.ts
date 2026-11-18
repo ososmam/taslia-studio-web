@@ -30,7 +30,6 @@ export const seedGames: Game[] = [
     },
     art: "/colorhex-cover.png",
     color: "#FFD23F",
-    playStoreUrl: "https://play.google.com/store/apps/details?id=com.Taslia.ColorHex",
     privacy: { en: privacy, ar: "" },
     terms: { en: terms, ar: "" },
     published: true,

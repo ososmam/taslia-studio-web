@@ -33,6 +33,7 @@ export function GameView({ lang, initial }: { lang: Lang; initial: Game | null }
           <div className="stores">
             {g.playStoreUrl && <a className="btn" href={g.playStoreUrl} target="_blank" rel="noopener"><Play /> {t.getOn} Google Play</a>}
             {g.appStoreUrl && <a className="btn" href={g.appStoreUrl} target="_blank" rel="noopener"><Apple /> {t.getOn} App Store</a>}
+            {!g.playStoreUrl && !g.appStoreUrl && <p className="tagline">{t.offStore}</p>}
           </div>
           <div className="legal-links">
             <Link href={`${base}/privacy/`}>{t.privacy}</Link>
