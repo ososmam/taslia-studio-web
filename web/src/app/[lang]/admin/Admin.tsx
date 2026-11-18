@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
-import { GoogleAuthProvider, getAuth, onAuthStateChanged, signInWithPopup, signOut, type User } from "firebase/auth";
+import { getAuth, isSignInWithEmailLink, onAuthStateChanged, sendSignInLinkToEmail, signInWithEmailLink, signOut, type User } from "firebase/auth";
 import { collection, deleteDoc, doc, getDocs, setDoc } from "firebase/firestore";
 import { getDownloadURL, getStorage, ref, uploadBytes } from "firebase/storage";
 import { app, db, firebaseReady } from "@/lib/firebase";
@@ -23,6 +23,19 @@ export function Admin() {
 
   useEffect(() => (app ? onAuthStateChanged(getAuth(app), setUser) : setUser(null)), []);
 
+  // Email-link sign-in: finish it when the user arrives from the emailed link.
+  useEffect(() => {
+    if (!app || !isSignInWithEmailLink(getAuth(app), location.href)) return;
+    const email = localStorage.getItem("adminEmail") || prompt("Confirm your email") || "";
+    signInWithEmailLink(getAuth(app), email, location.href)
+      .then(() => { localStorage.removeItem("adminEmail"); history.replaceState(null, "", location.pathname); })
+      .catch((e) => setMsg(`Sign-in link didn't work: ${e.message}. Request a new one.`));
+  }, []);
+  const sendLink = (email: string) => run(async () => {
+    await sendSignInLinkToEmail(getAuth(app!), email, { url: location.origin + location.pathname, handleCodeInApp: true });
+    localStorage.setItem("adminEmail", email);
+  }, `Sign-in link sent to ${email}. Open it on this device.`);
+
   const load = async () => {
     const snap = await getDocs(collection(db!, "games"));
     setGames(snap.docs.map((d) => ({ ...(d.data() as Game), slug: d.id })).sort((a, b) => a.order - b.order));
@@ -38,7 +51,15 @@ export function Admin() {
 
   if (!firebaseReady) return <Shell><p>Firebase isn&apos;t configured yet. Fill <code>web/.env.local</code> (see <code>.env.example</code>) and rebuild.</p></Shell>;
   if (user === undefined) return <Shell><p>Loading…</p></Shell>;
-  if (!user) return <Shell><button className="btn" onClick={() => signInWithPopup(getAuth(app!), new GoogleAuthProvider())}>Sign in with Google</button></Shell>;
+  if (!user) return (
+    <Shell msg={msg}>
+      <h1>Sign in</h1>
+      <form className="form" onSubmit={(e) => { e.preventDefault(); sendLink(String(new FormData(e.currentTarget).get("email"))); }}>
+        <label>Admin email<input name="email" type="email" required defaultValue={ADMIN ?? ""} autoComplete="email" /></label>
+        <div><button className="btn" disabled={busy}>{busy ? "Sending…" : "Email me a sign-in link"}</button></div>
+      </form>
+    </Shell>
+  );
   if (!allowed) return <Shell><p>{user.email} isn&apos;t allowed here.</p><button className="btn ghost" onClick={() => signOut(getAuth(app!))}>Sign out</button></Shell>;
 
   if (edit) {
