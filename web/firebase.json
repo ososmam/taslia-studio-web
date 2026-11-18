@@ -1,0 +1,26 @@
+{
+  "hosting": {
+    "public": "out",
+    "trailingSlash": true,
+    "ignore": ["firebase.json", "**/.*"],
+    "redirects": [
+      { "source": "/", "destination": "/en/", "type": 302 },
+      { "source": "/ColorHex/privacy.html", "destination": "/en/games/colorhex/privacy/", "type": 301 },
+      { "source": "/ColorHex/termsAndConditions.html", "destination": "/en/games/colorhex/terms/", "type": 301 },
+      { "source": "/index.html", "destination": "/en/", "type": 301 }
+    ],
+    "rewrites": [
+      { "regex": "^/en/games/[^/]+/privacy/?$", "destination": "/en/games/_/privacy/index.html" },
+      { "regex": "^/ar/games/[^/]+/privacy/?$", "destination": "/ar/games/_/privacy/index.html" },
+      { "regex": "^/en/games/[^/]+/terms/?$", "destination": "/en/games/_/terms/index.html" },
+      { "regex": "^/ar/games/[^/]+/terms/?$", "destination": "/ar/games/_/terms/index.html" },
+      { "regex": "^/en/games/[^/]+/?$", "destination": "/en/games/_/index.html" },
+      { "regex": "^/ar/games/[^/]+/?$", "destination": "/ar/games/_/index.html" }
+    ],
+    "headers": [
+      { "source": "/_next/static/**", "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }] }
+    ]
+  },
+  "firestore": { "rules": "firestore.rules" },
+  "storage": { "rules": "storage.rules" }
+}

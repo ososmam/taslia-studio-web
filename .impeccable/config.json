@@ -1,0 +1,35 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "bounce-easing",
+        "value": "cubic-bezier(.3, 1.6, .5, 1)",
+        "createdAt": "2026-11-18T15:43:02.532Z",
+        "reason": "Claude: spring overshoot is the toy pieces dropping into slots in the throwaway Toybox direction sketch"
+      },
+      {
+        "rule": "all-caps-body",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/preview.html"
+        ],
+        "createdAt": "2026-11-18T15:43:02.577Z",
+        "reason": "Claude: uppercase is only on short deck-wall headings and labels in the throwaway sketch, not body text"
+      },
+      {
+        "rule": "bounce-easing",
+        "value": "cubic-bezier(0.3, 1.6, 0.5, 1)",
+        "createdAt": "2026-11-18T15:58:57.902Z",
+        "reason": "Claude: the spring drop is the signature motion in the approved Toybox direction contract; user chose Toybox"
+      },
+      {
+        "rule": "bounce-easing",
+        "value": "var(--spring)",
+        "createdAt": "2026-11-18T15:58:57.948Z",
+        "reason": "Claude: same approved spring token"
+      }
+    ]
+  }
+}

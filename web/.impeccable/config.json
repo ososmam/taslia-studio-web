@@ -1,0 +1,14 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "bounce-easing",
+        "value": "var(--spring)",
+        "createdAt": "2026-11-18T16:08:14.515Z",
+        "reason": "Claude: spring drop is the signature motion in the approved Toybox direction contract (user chose Toybox)"
+      }
+    ]
+  }
+}

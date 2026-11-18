@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-18T00:00:00Z",
+  "title": "Design System: Taslia Studio",
+  "extensions": {
+    "colorMeta": {
+      "logo-red": { "role": "primary", "displayName": "Logo Red", "canonical": "#b91f25", "tonalRamp": ["#3a0a0c", "#5e1013", "#8f1519", "#b91f25", "#d9474c", "#ec7f82", "#f7b8ba", "#fde6e6"] },
+      "red-deep": { "role": "primary", "displayName": "Deep Red", "canonical": "#8f1519", "tonalRamp": ["#2c0607", "#4a0b0d", "#6b1013", "#8f1519", "#b3343a", "#d16a6e", "#ebaaac", "#fae3e4"] },
+      "toy-yellow": { "role": "secondary", "displayName": "Toy Yellow", "canonical": "#ffd23f", "tonalRamp": ["#3d2f00", "#664f00", "#997700", "#cc9f00", "#ffd23f", "#ffde73", "#ffeaa6", "#fff7d9"] },
+      "toy-cyan": { "role": "secondary", "displayName": "Toy Cyan", "canonical": "#1fb5e8", "tonalRamp": ["#05293a", "#0a4560", "#0f6a92", "#1690c2", "#1fb5e8", "#5fcbf0", "#a2e1f6", "#e0f5fc"] },
+      "toy-pink": { "role": "secondary", "displayName": "Toy Pink", "canonical": "#f0287a", "tonalRamp": ["#3d0620", "#660b35", "#990f4f", "#c91866", "#f0287a", "#f5639e", "#f9a1c4", "#fde0ec"] },
+      "toy-green": { "role": "secondary", "displayName": "Toy Green", "canonical": "#3bc45a", "tonalRamp": ["#0b3314", "#135522", "#1d7d33", "#2aa246", "#3bc45a", "#6fd486", "#a7e5b5", "#e0f6e5"] },
+      "ink": { "role": "neutral", "displayName": "Ink", "canonical": "#14110f", "tonalRamp": ["#14110f", "#2b2522", "#433a35", "#5c524b", "#7d7169", "#a1968e", "#c8bfb8", "#ede8e4"] },
+      "paper": { "role": "neutral", "displayName": "Paper White", "canonical": "#ffffff" },
+      "on-red-soft": { "role": "neutral", "displayName": "Soft Red Text", "canonical": "#ffd9d6" },
+      "ink-band-text": { "role": "neutral", "displayName": "Ink Band Text", "canonical": "#f3ebe2" },
+      "muted": { "role": "neutral", "displayName": "Muted", "canonical": "#5c524b" },
+      "line": { "role": "neutral", "displayName": "Line", "canonical": "#eadfd2" }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Hero headline, stacked one phrase per line; game titles at clamp(3rem, 7vw, 5.5rem). Arabic: line-height 1.25, letter-spacing 0." },
+      "headline": { "displayName": "Headline", "purpose": "Section headings, max 16ch." },
+      "title": { "displayName": "Title", "purpose": "Buttons, slot tags, game tagline." },
+      "body": { "displayName": "Body", "purpose": "Reading text; ledes 1.2rem; legal documents max 70ch." },
+      "label": { "displayName": "Label", "purpose": "Navigation links in the display face." }
+    },
+    "shadows": [
+      { "name": "lift", "value": "0 6px 0 rgba(20,17,15,0.9), 0 14px 24px rgba(20,17,15,0.25)", "purpose": "Buttons and the game page slot: solid ink thickness edge plus soft drop." },
+      { "name": "piece-edge", "value": "drop-shadow(0 6px 0 rgba(20,17,15,0.9)) drop-shadow(0 14px 18px rgba(20,17,15,0.25))", "purpose": "Lift as an SVG filter on toy pieces." },
+      { "name": "tag-edge", "value": "0 4px 0 rgba(20,17,15,0.85)", "purpose": "Slot tags." },
+      { "name": "slot-hole", "value": "inset 0 12px 0 rgba(0,0,0,0.35)", "purpose": "Game slots read as cut into the field." },
+      { "name": "tray-hole", "value": "inset 0 14px 0 rgba(0,0,0,0.3)", "purpose": "Trays holding pieces (0.4 alpha on ink)." },
+      { "name": "press", "value": "0 2px 0 rgba(20,17,15,0.9)", "purpose": "Button active state, pushed into its edge." }
+    ],
+    "motion": [
+      { "name": "spring", "value": "cubic-bezier(0.3, 1.6, 0.5, 1)", "purpose": "Intentional overshoot: piece drops (1.3s), button and slot hover rises (0.25s, 0.35s)." },
+      { "name": "ease-out", "value": "cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "Pointer drift (0.6s), art zoom, nav hover fills." },
+      { "name": "drop", "value": "translateY(-120vh) rotate(-50deg) -> rest, staggered 0.12s", "purpose": "Pieces fall into place on load." },
+      { "name": "nudge", "value": "up to 40px away within 320px of the pointer", "purpose": "Pieces drift from the cursor." },
+      { "name": "reduced-motion", "value": "animation and transition none", "purpose": "All motion off under prefers-reduced-motion." }
+    ],
+    "breakpoints": [
+      { "name": "mobile", "value": "760px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Yellow lacquered pill for the main action and store links.",
+      "html": "<button class=\"ds-btn\">Play our games <svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12h13M13 6l6 6-6 6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; gap: 10px; background: #ffd23f; color: #14110f; font: 800 1.2rem/1 'Baloo 2', sans-serif; padding: 16px 28px; border-radius: 99px; border: 0; cursor: pointer; box-shadow: 0 6px 0 rgba(20,17,15,0.9), 0 14px 24px rgba(20,17,15,0.25); transition: transform 0.25s cubic-bezier(0.3,1.6,0.5,1), box-shadow 0.25s cubic-bezier(0.16,1,0.3,1); } .ds-btn:hover { transform: translateY(-3px); } .ds-btn:active { transform: translateY(4px); box-shadow: 0 2px 0 rgba(20,17,15,0.9); } .ds-btn:focus-visible { outline: 3px solid #1fb5e8; outline-offset: 3px; }"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Secondary pill with a 3px ring in currentColor; white on the ink band.",
+      "html": "<div style=\"background:#14110f;padding:24px\"><button class=\"ds-btn-ghost\">Studio</button></div>",
+      "css": ".ds-btn-ghost { display: inline-flex; align-items: center; gap: 10px; background: transparent; color: #fff; font: 800 1.2rem/1 'Baloo 2', sans-serif; padding: 16px 28px; border-radius: 99px; border: 0; cursor: pointer; box-shadow: inset 0 0 0 3px currentColor; transition: transform 0.25s cubic-bezier(0.3,1.6,0.5,1); } .ds-btn-ghost:hover { transform: translateY(-3px); } .ds-btn-ghost:focus-visible { outline: 3px solid #ffd23f; outline-offset: 3px; }"
+    },
+    {
+      "name": "Game Slot",
+      "kind": "card",
+      "refersTo": "slot",
+      "description": "3:4 ink hole with full-bleed cover art and a tag in the game's own color; rises on hover.",
+      "html": "<div style=\"background:#b91f25;padding:24px;width:260px\"><a class=\"ds-slot\" href=\"#\"><span class=\"ds-slot-tag\">Color HEX<small>A super addictive minimal puzzle.</small></span></a></div>",
+      "css": ".ds-slot { position: relative; display: block; aspect-ratio: 3 / 4; border-radius: 28px; overflow: hidden; background: #14110f; text-decoration: none; color: #14110f; box-shadow: inset 0 12px 0 rgba(0,0,0,0.35); transition: transform 0.35s cubic-bezier(0.3,1.6,0.5,1); } .ds-slot:hover { transform: translateY(-14px) rotate(-1deg); } .ds-slot:focus-visible { outline: 3px solid #ffd23f; outline-offset: 3px; } .ds-slot-tag { position: absolute; inset-inline: 12px; bottom: 12px; padding: 12px 16px; border-radius: 18px; background: #ffd23f; font: 800 1.3rem/1.1 'Baloo 2', sans-serif; box-shadow: 0 4px 0 rgba(20,17,15,0.85); } .ds-slot-tag small { display: block; font: 500 0.85rem/1.3 Rubik, sans-serif; margin-top: 4px; }"
+    },
+    {
+      "name": "Empty Slot",
+      "kind": "card",
+      "refersTo": "slot",
+      "description": "Dashed placeholder for the next game, with a socket shape.",
+      "html": "<div style=\"background:#b91f25;padding:24px;width:260px\"><div class=\"ds-slot-empty\"><div><svg viewBox=\"0 0 100 100\" width=\"72\" height=\"72\" aria-hidden=\"true\"><path d=\"M50 4 L90 27 L90 73 L50 96 L10 73 L10 27 Z\" fill=\"#f0287a\" stroke=\"#f0287a\" stroke-width=\"6\" stroke-linejoin=\"round\"/></svg>Next game in the box</div></div></div>",
+      "css": ".ds-slot-empty { aspect-ratio: 3 / 4; border-radius: 28px; border: 4px dashed rgba(255,255,255,0.45); display: grid; place-items: center; text-align: center; padding: 24px; color: rgba(255,255,255,0.92); font: 700 1.1rem/1.25 'Baloo 2', sans-serif; } .ds-slot-empty svg { display: block; margin: 0 auto 12px; filter: drop-shadow(0 6px 0 rgba(20,17,15,0.9)); }"
+    },
+    {
+      "name": "Toy Piece Tray",
+      "kind": "custom",
+      "refersTo": "tray",
+      "description": "Inset bin holding lacquered SVG pieces with the solid edge plus soft drop.",
+      "html": "<div class=\"ds-tray\"><svg class=\"ds-piece\" style=\"left:10%;top:14%;width:34%;rotate:-8deg\" viewBox=\"0 0 100 100\"><path d=\"M50 4 L90 27 L90 73 L50 96 L10 73 L10 27 Z\" fill=\"#f0287a\" stroke=\"#f0287a\" stroke-width=\"6\" stroke-linejoin=\"round\"/></svg><svg class=\"ds-piece\" style=\"left:56%;top:40%;width:36%;rotate:10deg\" viewBox=\"0 0 100 100\"><path d=\"M50 6 L96 88 Q98 94 92 94 L8 94 Q2 94 4 88 Z\" fill=\"#ffd23f\"/></svg><svg class=\"ds-piece\" style=\"left:46%;top:6%;width:26%\" viewBox=\"0 0 100 100\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#1fb5e8\"/></svg></div>",
+      "css": ".ds-tray { position: relative; width: 360px; aspect-ratio: 4 / 3; border-radius: 36px; background: #b91f25; box-shadow: inset 0 14px 0 rgba(0,0,0,0.3); } .ds-piece { position: absolute; overflow: visible; filter: drop-shadow(0 6px 0 rgba(20,17,15,0.9)) drop-shadow(0 14px 18px rgba(20,17,15,0.25)); }"
+    },
+    {
+      "name": "Navigation",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Display-face pill links on red; hover fills a translucent pill.",
+      "html": "<nav class=\"ds-nav\"><a href=\"#\">Games</a><a href=\"#\">Studio</a><a href=\"#\" lang=\"ar\">عربي</a></nav>",
+      "css": ".ds-nav { display: flex; gap: 6px; background: #b91f25; padding: 16px; } .ds-nav a { color: #fff; text-decoration: none; font: 600 1.05rem/1 'Baloo 2', 'Baloo Bhaijaan 2', sans-serif; padding: 11px 16px; border-radius: 99px; transition: background 0.2s cubic-bezier(0.16,1,0.3,1); } .ds-nav a:hover { background: rgba(255,255,255,0.16); } .ds-nav a:focus-visible { outline: 3px solid #ffd23f; outline-offset: 3px; }"
+    },
+    {
+      "name": "Admin Input",
+      "kind": "input",
+      "refersTo": "input-admin",
+      "description": "Quiet admin field: line stroke, cyan on focus.",
+      "html": "<label class=\"ds-label\">Title<input class=\"ds-input\" value=\"Color HEX\"></label>",
+      "css": ".ds-label { display: grid; gap: 6px; font: 500 1rem Rubik, sans-serif; color: #14110f; } .ds-input { font: 400 1rem Rubik, sans-serif; padding: 10px 12px; border: 2px solid #eadfd2; border-radius: 12px; background: #fff; } .ds-input:focus { border-color: #1fb5e8; outline: none; } .ds-input:disabled { color: #5c524b; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Shape-Sorter Toybox",
+    "overview": "The logo's scattered shapes became physical toy pieces, and every game is a slot they drop into. The home page is a solid field of logo red; lacquered pieces in four toy colors fall onto it with a springy bounce, sit with a visible thickness edge, and multiply into new colors where they overlap. Games live in dark ink slots cut into the field, each one full-height cover art with a colored tag at the bottom, and the open end of the row is the floor the pieces land on.\n\nDensity is low and the type is big. Chunky rounded display (Baloo 2, Baloo Bhaijaan 2 in Arabic) carries every headline and action; Rubik carries reading. Reading pages (games list, studio, legal) drop to plain white so the red stays the brand ground and the text stays easy. The admin is the same tokens, quiet: white cards on white, yellow and cyan only as state.\n\nThe world is bilingual and mirrored: English LTR and Arabic RTL share every component, using logical properties throughout. Rejected along the way: cream reading pages, gradients, glass.",
+    "keyCharacteristics": [
+      "Logo red as a solid field, never a tint or gradient.",
+      "Four lacquered toy colors reserved for pieces, actions, and game tags.",
+      "Depth as a physical object: solid ink thickness edge plus a soft drop.",
+      "3:4 ink slots with an inset hole shadow and full-bleed cover art.",
+      "Pill buttons, generous radii, spring motion that respects reduced motion."
+    ],
+    "rules": [
+      { "name": "The Red Owns The Ground Rule", "body": "Logo red is a solid field, never a tint, gradient, or accent stripe. On the ink band, red returns as the tray the pieces sit in.", "section": "colors" },
+      { "name": "The Toybox Rule", "body": "Yellow, cyan, pink, and green appear only on pieces, actions, game tags, and focus or state. They are never section backgrounds or body text colors.", "section": "colors" },
+      { "name": "The White Reading Rule", "body": "Long reading happens on plain white. Cream and tinted paper were tried and rejected.", "section": "colors" },
+      { "name": "The Arabic Leading Rule", "body": "Arabic headings reset to line-height 1.25 and letter-spacing 0. The tight Latin setting (0.95, -0.02em) clips Arabic ascenders and joins.", "section": "typography" },
+      { "name": "The Display For Action Rule", "body": "Every button, nav link, and tag is set in the display face at 600 or 800. Rubik never sets an action.", "section": "typography" },
+      { "name": "The Lacquered Block Rule", "body": "A lifted thing always gets both layers: the solid ink edge and the soft drop. The edge alone looks flat and brutalist; the drop alone looks like a generic card.", "section": "elevation" },
+      { "name": "The Press Rule", "body": "Pressing a button pushes it into its edge (translateY 4px, edge shrinks to 2px). Hover raises it 3px.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do fill brand pages with solid logo red and end them on deep red.",
+      "Do give every lifted object both Lift layers, and every hole an inset top shadow.",
+      "Do keep game slots at 3:4 with full-bleed art and a tag in the game's own color.",
+      "Do use the yellow focus outline (3px, 3px offset) on red and ink, and cyan on white.",
+      "Do use logical properties and mirror directional icons so Arabic RTL matches English.",
+      "Do use the spring curve (cubic-bezier(0.3, 1.6, 0.5, 1)) for drops, lifts, and hover rises; it overshoots on purpose. Use ease-out for drift and fades.",
+      "Do switch off all animation and transitions under prefers-reduced-motion."
+    ],
+    "donts": [
+      "Don't use gradients, glass, or blur anywhere.",
+      "Don't use toy colors as section backgrounds or text colors.",
+      "Don't set reading pages on cream or tinted paper; they are white.",
+      "Don't use the solid ink edge without its soft drop.",
+      "Don't set buttons or tags in the body face."
+    ]
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "title": "Taslia Studio — choose the visual world",
+  "question": "The roll assigned Shape-Sorter Toybox. Keep it, take an alternate, or re-roll. Every card keeps the red TASLIA logo.",
+  "options": [
+    {
+      "id": "assigned",
+      "label": "Shape-Sorter Toybox",
+      "kicker": "THE ROLL",
+      "lineage": "wooden shape-sorter toys and chunky play blocks",
+      "thesis": "Taslia's scattered shapes become real toy pieces, and every game is a slot they drop into.",
+      "palette": ["#B91F25", "#FFD23F", "#1FB5E8", "#F0287A", "#14110F", "#FFFFFF"],
+      "materials": ["lacquered toy-block color", "chunky rounded type", "springy physics"],
+      "viewport": "Red field, logo big, triangles/circles/hexes tumbling into a row of game slots; one tap opens a game.",
+      "risk": "Can read toddler-ish to publishers if type and spacing aren't kept sharp.",
+      "raised": [
+        { "from": "challenger-skate", "raise": "Each game slot shows full-bleed game art at full height, not a small icon tile." },
+        { "from": "challenger-botanical", "raise": "Every game card shares one exact scale and baseline, so 2 games look as deliberate as 5." }
+      ]
+    },
+    {
+      "id": "challenger-skate",
+      "label": "Deck-Wall Game Rack",
+      "verdict": "competitive",
+      "lineage": "skate-shop deck wall",
+      "thesis": "Games racked like decks; pull one off the wall and it flips to store links.",
+      "palette": ["#14110F", "#00D1C1", "#FF3E9A", "#F4EFE6", "#FFE600"],
+      "materials": ["silkscreen ink", "grip-tape black", "3D card flip"],
+      "viewport": "A horizontal rack of tall game-art cards under the logo; one pulled forward and flipped.",
+      "case": "Strong player appeal and makes game art the hero; loses on family/partner clarity.",
+      "risk": "Edgy street tone fights the family voice.",
+      "hero": "https://impeccable.style/worlds/cards/pop-culture-shelf-skate-deck-wall-hero.webp"
+    },
+    {
+      "id": "model-pick",
+      "label": "Home-Screen Grid",
+      "kicker": "IMPECCABLE’S PICK",
+      "lineage": "phone home screen and dock",
+      "thesis": "The site is a phone home screen: game icons open into full game pages.",
+      "palette": ["#B91F25", "#FFFFFF", "#14110F", "#F2F2F5"],
+      "materials": ["app icons", "dock nav", "springboard motion"],
+      "viewport": "A big phone-shaped home screen with Taslia's game icons and a dock; tap zooms into a game.",
+      "risk": "Familiar: this is where most app-studio sites land."
+    },
+    {
+      "id": "challenger-botanical",
+      "label": "Botanical Folio",
+      "verdict": "declined",
+      "lineage": "seasonal botanical plates",
+      "thesis": "Games shown as fixed-scale plates across a life cycle.",
+      "palette": ["#F3EAD8", "#2F6B3A", "#C2281F", "#555"],
+      "materials": ["engraved plates", "hairline rules"],
+      "viewport": "A row of same-scale plates, one per game.",
+      "case": "Players and families don't identify with it.",
+      "kept": "One strict shared scale for every game card.",
+      "risk": "Quiet and archival for a casual-games studio."
+    },
+    {
+      "id": "challenger-colorchord",
+      "label": "Silk Color Chords",
+      "verdict": "declined",
+      "lineage": "overlapping silk banners",
+      "thesis": "Translucent color bands overlapping into new colors.",
+      "palette": ["#2B2E83", "#A3263A", "#F2A900", "#FFFFFF"],
+      "materials": ["translucent silk", "generative overlap"],
+      "viewport": "Colored bands crossing a white field behind the logo.",
+      "case": "Pretty but says nothing about games.",
+      "kept": "Colors combine when shapes overlap (multiply blend on the toy pieces).",
+      "risk": "Abstract; weak product clarity."
+    }
+  ],
+  "reroll": { "registers": ["safer", "bolder"] },
+  "canon": true,
+  "canonCard": {
+    "label": "Classic studio site",
+    "thesis": "Hero banner, games grid, about, footer, executed cleanly.",
+    "palette": ["#FFFFFF", "#14110F", "#B91F25"],
+    "materials": ["clean grid", "game screenshots"],
+    "viewport": "Logo + tagline hero over game art, then a games grid.",
+    "risk": "Looks like every other small studio."
+  },
+  "buildPath": { "value": "code", "toggle": false },
+  "steer": true
+}

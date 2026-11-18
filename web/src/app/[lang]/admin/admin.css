@@ -1,0 +1,30 @@
+.admin { min-height: 100vh; direction: ltr; }
+.admin header { display: flex; align-items: center; gap: 12px; padding: 14px 24px; background: #fff; border-bottom: 1px solid var(--line); }
+.admin header img { border-radius: 10px; }
+.admin .who { margin-inline-start: auto; color: var(--muted); font-size: 0.95rem; }
+.admin main { max-width: 860px; margin: 0 auto; padding: 40px 16px 96px; }
+.admin h1 { font-size: 2.6rem; margin-bottom: 24px; }
+.admin .btn { font-size: 1rem; padding: 12px 20px; box-shadow: 0 4px 0 rgba(20,17,15,.9); }
+.admin .btn.danger { color: var(--red); }
+.admin .link { background: none; border: 0; font: inherit; color: var(--ink); text-decoration: underline; cursor: pointer; padding: 6px; }
+.admin .msg { background: #fff; border-radius: 14px; padding: 12px 16px; margin-bottom: 20px; box-shadow: inset 0 0 0 2px var(--yellow); }
+.admin .list { list-style: none; padding: 0; margin-bottom: 24px; display: grid; gap: 10px; }
+.admin .list li { display: flex; align-items: center; gap: 16px; background: #fff; border-radius: 18px; padding: 10px 14px; }
+.admin .list img, .admin .list .ph { width: 48px; height: 64px; object-fit: cover; border-radius: 10px; background: var(--line); }
+.admin .list div { flex: 1; display: grid; }
+.admin .list small { color: var(--muted); }
+.admin .empty { background: #fff; border-radius: 18px; padding: 20px; margin-bottom: 24px; display: grid; gap: 14px; justify-items: start; }
+.admin .form { display: grid; gap: 18px; }
+.admin label { display: grid; gap: 6px; font-weight: 500; }
+.admin label small { color: var(--muted); font-weight: 400; }
+.admin label.check { display: flex; align-items: center; gap: 10px; }
+.admin fieldset { border: 1px solid var(--line); border-radius: 18px; padding: 14px 18px 18px; display: grid; gap: 12px; background: #fff; }
+.admin legend { font-weight: 700; padding-inline: 6px; }
+.admin input:not([type=checkbox]):not([type=color]):not([type=file]), .admin textarea {
+  font: inherit; font-weight: 400; padding: 10px 12px; border: 2px solid var(--line); border-radius: 12px; background: #fff; width: 100%;
+}
+.admin input:focus, .admin textarea:focus { border-color: var(--cyan); outline: none; }
+.admin input:disabled { background: var(--paper); color: var(--muted); }
+.admin input[type=color] { width: 64px; height: 40px; border: 0; background: none; }
+.admin .thumb { width: 120px; border-radius: 14px; }
+.admin .bar { position: sticky; bottom: 0; display: flex; gap: 12px; padding: 16px 0; margin-top: 24px; background: var(--paper); }

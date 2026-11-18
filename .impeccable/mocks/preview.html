@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Taslia Directions</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;800&family=Archivo+Black&family=Rubik:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}body{font-family:Rubik,sans-serif;background:#111;color:#fff}
+nav.tabs{position:sticky;top:0;z-index:9;display:flex;gap:8px;padding:10px 16px;background:#000;flex-wrap:wrap}
+nav.tabs a{color:#fff;text-decoration:none;padding:6px 12px;border:1px solid #444;border-radius:99px;font-size:14px}
+section{min-height:100vh;position:relative;overflow:hidden}
+.lbl{position:absolute;bottom:12px;left:16px;font:600 12px Rubik;opacity:.6;letter-spacing:.1em;text-transform:uppercase}
+.logo{width:72px;height:72px;border-radius:16px}
+/* 1 toybox */
+#toy{background:#B91F25;color:#fff;padding:24px 5vw}
+#toy header{display:flex;align-items:center;gap:14px;font:800 20px 'Baloo 2'}
+#toy header nav{margin-left:auto;display:flex;gap:22px;font-size:17px}
+#toy h1{font:800 clamp(48px,9vw,128px)/.9 'Baloo 2';margin:6vh 0 2vh;max-width:11ch}
+#toy p{font-size:20px;max-width:38ch;opacity:.9}
+.pieces{position:absolute;inset:0;pointer-events:none}
+.pc{position:absolute;animation:drop 1.4s cubic-bezier(.3,1.6,.5,1) both}
+@keyframes drop{from{transform:translateY(-110vh) rotate(-40deg)}}
+.slots{display:flex;gap:2vw;margin-top:6vh;position:relative}
+.slot{width:min(22vw,240px);aspect-ratio:3/4;border-radius:28px;background:#14110F;box-shadow:inset 0 10px 0 rgba(0,0,0,.35);overflow:hidden;position:relative;transition:transform .3s cubic-bezier(.3,1.6,.5,1)}
+.slot:hover{transform:translateY(-12px)}
+.slot img{width:100%;height:100%;object-fit:cover}
+.slot.empty{background:transparent;border:4px dashed rgba(255,255,255,.35);box-shadow:none;display:grid;place-items:center;font:800 18px 'Baloo 2';opacity:.8}
+.slot span{position:absolute;left:0;right:0;bottom:0;padding:14px;background:#FFD23F;color:#14110F;font:800 20px 'Baloo 2'}
+.btn{display:inline-block;margin-top:22px;background:#FFD23F;color:#14110F;font:800 20px 'Baloo 2';padding:12px 28px;border-radius:99px;box-shadow:0 6px 0 #14110F}
+/* 2 deck wall */
+#deck{background:#14110F;padding:24px 5vw}
+#deck header{display:flex;align-items:center;gap:14px;font:20px 'Archivo Black';letter-spacing:.04em}
+#deck h1{font:clamp(44px,8vw,110px)/.9 'Archivo Black';color:#00D1C1;margin:5vh 0 1vh;text-transform:uppercase}
+#deck h1 b{color:#FF3E9A}
+.rack{display:flex;gap:18px;margin-top:5vh;perspective:1200px;overflow-x:auto;padding-bottom:20px}
+.deckc{flex:0 0 200px;height:52vh;border-radius:100px;background:#222 repeating-linear-gradient(45deg,#1c1c1c 0 3px,#262626 3px 6px);border:3px solid #333;display:grid;place-items:center;color:#555;font:20px 'Archivo Black';writing-mode:vertical-rl}
+.deckc.pull{transform:translateY(-24px) rotateY(-18deg);border-color:#FFE600;overflow:hidden;writing-mode:initial;padding:0}
+.deckc.pull img{width:100%;height:100%;object-fit:cover}
+/* 3 home screen */
+#home{background:#F2F2F5;color:#14110F;display:grid;grid-template-columns:1fr auto;align-items:center;gap:5vw;padding:5vh 7vw}
+#home h1{font:800 clamp(40px,6vw,88px)/.95 Rubik;margin:20px 0}
+#home h1 em{color:#B91F25;font-style:normal}
+.phone{width:340px;height:690px;border-radius:52px;background:#B91F25;border:12px solid #14110F;padding:56px 24px;display:flex;flex-direction:column}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px 14px}
+.app{text-align:center;font-size:11px;color:#fff}
+.app i{display:block;aspect-ratio:1;border-radius:22%;background:#fff;margin-bottom:6px;overflow:hidden}
+.app i img{width:100%;height:100%;object-fit:cover}
+.app.soon i{background:rgba(255,255,255,.25)}
+.dock{margin-top:auto;background:rgba(255,255,255,.25);border-radius:28px;padding:12px;display:flex;justify-content:space-around;font-size:12px;font-weight:600}
+/* 4 classic */
+#classic{background:#fff;color:#14110F}
+#classic header{display:flex;align-items:center;gap:12px;padding:20px 7vw;font-weight:800;font-size:20px;border-bottom:1px solid #eee}
+#classic header nav{margin-left:auto;display:flex;gap:28px;font-weight:400;font-size:16px}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:4vw;align-items:center;padding:8vh 7vw}
+.hero h1{font:800 clamp(40px,5vw,72px)/1 Rubik}
+.hero img{width:100%;border-radius:20px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;padding:0 7vw 6vh}
+.cards div{height:140px;border-radius:16px;background:#f3f3f3}
+@media(max-width:760px){.hero,#home{grid-template-columns:1fr}.slot{width:40vw}.phone{transform:scale(.85);transform-origin:top left}#toy header nav,#classic header nav{display:none}}
+</style></head><body>
+<nav class="tabs"><a href="#toy">1 · Shape-Sorter Toybox</a><a href="#deck">2 · Deck-Wall Rack</a><a href="#home">3 · Home-Screen Grid</a><a href="#classic">4 · Classic studio</a></nav>
+
+<section id="toy">
+ <svg class="pieces" viewBox="0 0 1000 700" preserveAspectRatio="none">
+  <g style="mix-blend-mode:multiply">
+  <polygon class="pc" style="animation-delay:.1s" points="820,90 900,230 740,230" fill="#FFD23F"/>
+  <circle class="pc" style="animation-delay:.3s" cx="690" cy="160" r="50" fill="#1FB5E8"/>
+  <polygon class="pc" style="animation-delay:.5s" points="900,330 950,360 950,420 900,450 850,420 850,360" fill="#F0287A"/>
+  <rect class="pc" style="animation-delay:.7s" x="760" y="280" width="70" height="70" rx="12" fill="#3BC45A" transform="rotate(18 795 315)"/>
+  </g>
+ </svg>
+ <header><img class="logo" src="../../assets/img/favicons/Logo512px.png" alt="">Taslia Studio<nav><span>Games</span><span>Studio</span><span>عربي</span></nav></header>
+ <h1>Small games. Big family fun.</h1>
+ <p>Hyper-casual games you can pick up in a second and play together.</p>
+ <a class="btn">See our games</a>
+ <div class="slots">
+  <div class="slot"><img src="../../assets/img/illustrations/ColorHexweb.png" alt=""><span>Color HEX</span></div>
+  <div class="slot empty">Next game ▲</div>
+  <div class="slot empty">● ■ ⬢</div>
+ </div>
+ <div class="lbl">Direction 1 · rough code sketch</div>
+</section>
+
+<section id="deck">
+ <header><img class="logo" src="../../assets/img/favicons/Logo512px.png" alt="">TASLIA STUDIO</header>
+ <h1>Pick a game.<br><b>Pull it off the wall.</b></h1>
+ <div class="rack">
+  <div class="deckc pull"><img src="../../assets/img/illustrations/ColorHexweb.png" alt=""></div>
+  <div class="deckc">COMING SOON</div><div class="deckc">TASLIA</div><div class="deckc">COMING SOON</div><div class="deckc">TASLIA</div>
+ </div>
+ <div class="lbl">Direction 2 · rough code sketch</div>
+</section>
+
+<section id="home">
+ <div><img class="logo" src="../../assets/img/favicons/Logo512px.png" alt="">
+  <h1>Your gate to <em>entertainment.</em></h1>
+  <p style="font-size:20px;max-width:34ch">Tap a game to open it. Hyper-casual fun for the whole family.</p></div>
+ <div class="phone">
+  <div class="grid">
+   <div class="app"><i><img src="../../assets/img/illustrations/ColorHexweb.png" alt=""></i>Color HEX</div>
+   <div class="app soon"><i></i>Soon</div><div class="app soon"><i></i>Soon</div><div class="app soon"><i></i>Soon</div>
+  </div>
+  <div class="dock"><span>Games</span><span>Studio</span><span>Support</span><span>AR</span></div>
+ </div>
+ <div class="lbl" style="color:#14110F">Direction 3 · rough code sketch</div>
+</section>
+
+<section id="classic">
+ <header><img class="logo" style="width:44px;height:44px;border-radius:10px" src="../../assets/img/favicons/Logo512px.png" alt="">Taslia Studio<nav><span>Games</span><span>About</span><span>Contact</span><span>عربي</span></nav></header>
+ <div class="hero"><div><h1>Your gate to entertainment.</h1><p style="margin-top:16px;font-size:19px;color:#555">Hyper-casual mobile games for everyone in the family.</p><a class="btn" style="background:#B91F25;color:#fff;box-shadow:none">Our games</a></div>
+ <img src="../../assets/img/illustrations/WebHeader.png" alt=""></div>
+ <div class="cards"><div></div><div></div><div></div></div>
+ <div class="lbl" style="color:#14110F">Direction 4 · rough code sketch</div>
+</section>
+</body></html>
