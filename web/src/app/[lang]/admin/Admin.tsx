@@ -55,7 +55,7 @@ export function Admin() {
     <Shell msg={msg}>
       <h1>Sign in</h1>
       <form className="form" onSubmit={(e) => { e.preventDefault(); sendLink(String(new FormData(e.currentTarget).get("email"))); }}>
-        <label>Admin email<input name="email" type="email" required defaultValue={ADMIN ?? ""} autoComplete="email" /></label>
+        <label>Admin email<input name="email" type="email" required autoComplete="off" /></label>
         <div><button className="btn" disabled={busy}>{busy ? "Sending…" : "Email me a sign-in link"}</button></div>
       </form>
     </Shell>
