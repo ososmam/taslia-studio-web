@@ -1,0 +1,11 @@
+{
+  "hosting": {
+    "public": "public",
+    "ignore": ["firebase.json", "**/.*"],
+    "headers": [
+      { "source": "/games/**", "headers": [{ "key": "Access-Control-Allow-Origin", "value": "*" }] },
+      { "source": "/games/*/levels/index.json", "headers": [{ "key": "Cache-Control", "value": "max-age=300" }] },
+      { "source": "/games/*/levels/pack-*.json", "headers": [{ "key": "Cache-Control", "value": "max-age=31536000, immutable" }] }
+    ]
+  }
+}

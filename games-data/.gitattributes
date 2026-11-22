@@ -1,0 +1,2 @@
+# Signed files: bytes must never change (line endings would break the signature)
+public/games/** -text
