@@ -1,5 +1,13 @@
 {
   "game": "colorhex",
   "version": 1,
-  "packs": []
+  "packs": [
+    {
+      "id": "pack-003",
+      "file": "pack-003.json",
+      "version": 1,
+      "minApp": 14,
+      "sha256": "ea1c9ac421032a599f7cd066a5eee0452ba9d788072622455f02ceecec574442"
+    }
+  ]
 }

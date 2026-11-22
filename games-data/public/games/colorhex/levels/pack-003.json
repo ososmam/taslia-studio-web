@@ -1,0 +1,1760 @@
+{
+ "id": "pack-003",
+ "chapter": 3,
+ "name": "Lava Rift",
+ "levels": [
+  {
+   "n": 41,
+   "moves": 20,
+   "seed": 3583,
+   "hard": 0,
+   "stars": [
+    0,
+    4,
+    8
+   ],
+   "goals": [
+    {
+     "type": "tile",
+     "value": 128
+    }
+   ],
+   "obstacles": [
+    {
+     "kind": "ice",
+     "x": 0,
+     "y": 2,
+     "hp": 1,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 1,
+     "y": 1,
+     "hp": 1,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 4,
+     "y": 5,
+     "hp": 1,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 2,
+     "y": 5,
+     "hp": 1,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 4,
+     "y": 4,
+     "hp": 1,
+     "value": 0
+    }
+   ]
+  },
+  {
+   "n": 42,
+   "moves": 22,
+   "seed": 9075,
+   "hard": 0,
+   "stars": [
+    0,
+    5,
+    8
+   ],
+   "goals": [
+    {
+     "type": "break",
+     "value": 4
+    },
+    {
+     "type": "tile",
+     "value": 128
+    }
+   ],
+   "obstacles": [
+    {
+     "kind": "stone",
+     "x": 3,
+     "y": 4,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 4,
+     "y": 7,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 0,
+     "y": 3,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 0,
+     "y": 5,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 3,
+     "y": 2,
+     "hp": 2,
+     "value": 0
+    }
+   ]
+  },
+  {
+   "n": 43,
+   "moves": 26,
+   "seed": 4407,
+   "hard": 0,
+   "stars": [
+    0,
+    6,
+    10
+   ],
+   "goals": [
+    {
+     "type": "score",
+     "value": 2000
+    }
+   ],
+   "obstacles": [
+    {
+     "kind": "lock",
+     "x": 2,
+     "y": 1,
+     "hp": 1,
+     "value": 64
+    },
+    {
+     "kind": "lock",
+     "x": 4,
+     "y": 6,
+     "hp": 1,
+     "value": 64
+    },
+    {
+     "kind": "ice",
+     "x": 3,
+     "y": 3,
+     "hp": 1,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 0,
+     "y": 2,
+     "hp": 1,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 1,
+     "y": 3,
+     "hp": 1,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 1,
+     "y": 2,
+     "hp": 1,
+     "value": 0
+    }
+   ]
+  },
+  {
+   "n": 44,
+   "moves": 26,
+   "seed": 5510,
+   "hard": 0,
+   "stars": [
+    0,
+    6,
+    10
+   ],
+   "goals": [
+    {
+     "type": "tile",
+     "value": 256
+    }
+   ],
+   "obstacles": [
+    {
+     "kind": "ice",
+     "x": 4,
+     "y": 3,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 0,
+     "y": 6,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 1,
+     "y": 7,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 4,
+     "y": 6,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 2,
+     "y": 5,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 0,
+     "y": 3,
+     "hp": 2,
+     "value": 0
+    }
+   ]
+  },
+  {
+   "n": 45,
+   "moves": 28,
+   "seed": 5151,
+   "hard": 1,
+   "stars": [
+    0,
+    6,
+    11
+   ],
+   "goals": [
+    {
+     "type": "tile",
+     "value": 256
+    },
+    {
+     "type": "break",
+     "value": 4
+    }
+   ],
+   "obstacles": [
+    {
+     "kind": "stone",
+     "x": 1,
+     "y": 7,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 2,
+     "y": 1,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 2,
+     "y": 5,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 0,
+     "y": 2,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 0,
+     "y": 5,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 4,
+     "y": 6,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 0,
+     "y": 3,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 0,
+     "y": 1,
+     "hp": 2,
+     "value": 0
+    }
+   ]
+  },
+  {
+   "n": 46,
+   "moves": 12,
+   "seed": 3003,
+   "hard": 0,
+   "stars": [
+    0,
+    3,
+    5
+   ],
+   "goals": [
+    {
+     "type": "break",
+     "value": 6
+    }
+   ],
+   "obstacles": [
+    {
+     "kind": "stone",
+     "x": 1,
+     "y": 5,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 3,
+     "y": 1,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 3,
+     "y": 5,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 3,
+     "y": 7,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 1,
+     "y": 3,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 0,
+     "y": 7,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 3,
+     "y": 3,
+     "hp": 2,
+     "value": 0
+    }
+   ]
+  },
+  {
+   "n": 47,
+   "moves": 28,
+   "seed": 2160,
+   "hard": 0,
+   "stars": [
+    0,
+    6,
+    11
+   ],
+   "goals": [
+    {
+     "type": "tile",
+     "value": 256
+    }
+   ],
+   "obstacles": [
+    {
+     "kind": "lock",
+     "x": 1,
+     "y": 6,
+     "hp": 1,
+     "value": 128
+    },
+    {
+     "kind": "lock",
+     "x": 3,
+     "y": 6,
+     "hp": 1,
+     "value": 128
+    },
+    {
+     "kind": "lock",
+     "x": 2,
+     "y": 5,
+     "hp": 1,
+     "value": 128
+    },
+    {
+     "kind": "ice",
+     "x": 2,
+     "y": 6,
+     "hp": 1,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 3,
+     "y": 7,
+     "hp": 1,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 1,
+     "y": 7,
+     "hp": 1,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 4,
+     "y": 4,
+     "hp": 1,
+     "value": 0
+    }
+   ]
+  },
+  {
+   "n": 48,
+   "moves": 30,
+   "seed": 2657,
+   "hard": 0,
+   "stars": [
+    0,
+    7,
+    11
+   ],
+   "goals": [
+    {
+     "type": "score",
+     "value": 3000
+    },
+    {
+     "type": "break",
+     "value": 5
+    }
+   ],
+   "obstacles": [
+    {
+     "kind": "stone",
+     "x": 0,
+     "y": 1,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 1,
+     "y": 4,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 2,
+     "y": 6,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 4,
+     "y": 6,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 4,
+     "y": 2,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 2,
+     "y": 2,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 3,
+     "y": 6,
+     "hp": 1,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 3,
+     "y": 4,
+     "hp": 1,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 1,
+     "y": 6,
+     "hp": 1,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 0,
+     "y": 6,
+     "hp": 1,
+     "value": 0
+    }
+   ]
+  },
+  {
+   "n": 49,
+   "moves": 38,
+   "seed": 9429,
+   "hard": 0,
+   "stars": [
+    0,
+    8,
+    14
+   ],
+   "goals": [
+    {
+     "type": "tile",
+     "value": 512
+    }
+   ],
+   "obstacles": [
+    {
+     "kind": "ice",
+     "x": 3,
+     "y": 2,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 0,
+     "y": 1,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 3,
+     "y": 3,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 4,
+     "y": 6,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 0,
+     "y": 3,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 0,
+     "y": 4,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 3,
+     "y": 6,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 2,
+     "y": 1,
+     "hp": 2,
+     "value": 0
+    }
+   ]
+  },
+  {
+   "n": 50,
+   "moves": 30,
+   "seed": 6307,
+   "hard": 2,
+   "stars": [
+    0,
+    7,
+    11
+   ],
+   "goals": [
+    {
+     "type": "tile",
+     "value": 256
+    },
+    {
+     "type": "break",
+     "value": 6
+    }
+   ],
+   "obstacles": [
+    {
+     "kind": "stone",
+     "x": 2,
+     "y": 2,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 3,
+     "y": 6,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 0,
+     "y": 5,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 0,
+     "y": 1,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 0,
+     "y": 3,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 4,
+     "y": 2,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 2,
+     "y": 4,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 3,
+     "y": 7,
+     "hp": 3,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 1,
+     "y": 4,
+     "hp": 3,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 3,
+     "y": 3,
+     "hp": 3,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 4,
+     "y": 3,
+     "hp": 3,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 1,
+     "y": 7,
+     "hp": 3,
+     "value": 0
+    }
+   ]
+  },
+  {
+   "n": 51,
+   "moves": 26,
+   "seed": 3166,
+   "hard": 0,
+   "stars": [
+    0,
+    6,
+    10
+   ],
+   "goals": [
+    {
+     "type": "tile",
+     "value": 256
+    }
+   ],
+   "obstacles": [
+    {
+     "kind": "stone",
+     "x": 2,
+     "y": 3,
+     "hp": 1,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 1,
+     "y": 5,
+     "hp": 1,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 2,
+     "y": 7,
+     "hp": 1,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 3,
+     "y": 5,
+     "hp": 1,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 2,
+     "y": 1,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 4,
+     "y": 5,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 3,
+     "y": 6,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 3,
+     "y": 1,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "lock",
+     "x": 3,
+     "y": 7,
+     "hp": 1,
+     "value": 128
+    }
+   ]
+  },
+  {
+   "n": 52,
+   "moves": 14,
+   "seed": 1029,
+   "hard": 0,
+   "stars": [
+    0,
+    3,
+    5
+   ],
+   "goals": [
+    {
+     "type": "break",
+     "value": 8
+    }
+   ],
+   "obstacles": [
+    {
+     "kind": "stone",
+     "x": 4,
+     "y": 6,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 1,
+     "y": 1,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 2,
+     "y": 4,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 0,
+     "y": 7,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 3,
+     "y": 2,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 4,
+     "y": 4,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 0,
+     "y": 3,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 2,
+     "y": 6,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 0,
+     "y": 5,
+     "hp": 2,
+     "value": 0
+    }
+   ]
+  },
+  {
+   "n": 53,
+   "moves": 34,
+   "seed": 4432,
+   "hard": 0,
+   "stars": [
+    0,
+    7,
+    13
+   ],
+   "goals": [
+    {
+     "type": "score",
+     "value": 4000
+    }
+   ],
+   "obstacles": [
+    {
+     "kind": "ice",
+     "x": 4,
+     "y": 4,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 0,
+     "y": 3,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 3,
+     "y": 4,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 0,
+     "y": 7,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 0,
+     "y": 5,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 0,
+     "y": 1,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 3,
+     "y": 3,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 2,
+     "y": 1,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "lock",
+     "x": 1,
+     "y": 4,
+     "hp": 1,
+     "value": 128
+    },
+    {
+     "kind": "lock",
+     "x": 4,
+     "y": 5,
+     "hp": 1,
+     "value": 128
+    }
+   ]
+  },
+  {
+   "n": 54,
+   "moves": 40,
+   "seed": 3688,
+   "hard": 0,
+   "stars": [
+    0,
+    9,
+    15
+   ],
+   "goals": [
+    {
+     "type": "tile",
+     "value": 512
+    }
+   ],
+   "obstacles": [
+    {
+     "kind": "lock",
+     "x": 2,
+     "y": 2,
+     "hp": 1,
+     "value": 256
+    },
+    {
+     "kind": "lock",
+     "x": 2,
+     "y": 6,
+     "hp": 1,
+     "value": 256
+    },
+    {
+     "kind": "lock",
+     "x": 4,
+     "y": 6,
+     "hp": 1,
+     "value": 256
+    },
+    {
+     "kind": "ice",
+     "x": 3,
+     "y": 5,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 4,
+     "y": 2,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 2,
+     "y": 3,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 0,
+     "y": 7,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 3,
+     "y": 4,
+     "hp": 2,
+     "value": 0
+    }
+   ]
+  },
+  {
+   "n": 55,
+   "moves": 42,
+   "seed": 9314,
+   "hard": 1,
+   "stars": [
+    0,
+    9,
+    16
+   ],
+   "goals": [
+    {
+     "type": "tile",
+     "value": 512
+    },
+    {
+     "type": "break",
+     "value": 6
+    }
+   ],
+   "obstacles": [
+    {
+     "kind": "stone",
+     "x": 0,
+     "y": 3,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 2,
+     "y": 4,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 4,
+     "y": 3,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 2,
+     "y": 6,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 3,
+     "y": 1,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 0,
+     "y": 7,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 4,
+     "y": 5,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 0,
+     "y": 5,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 1,
+     "y": 5,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 4,
+     "y": 6,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 4,
+     "y": 4,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 1,
+     "y": 2,
+     "hp": 2,
+     "value": 0
+    }
+   ]
+  },
+  {
+   "n": 56,
+   "moves": 30,
+   "seed": 9971,
+   "hard": 0,
+   "stars": [
+    0,
+    7,
+    11
+   ],
+   "goals": [
+    {
+     "type": "break",
+     "value": 8
+    },
+    {
+     "type": "tile",
+     "value": 256
+    }
+   ],
+   "obstacles": [
+    {
+     "kind": "stone",
+     "x": 2,
+     "y": 7,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 4,
+     "y": 4,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 0,
+     "y": 6,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 4,
+     "y": 1,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 2,
+     "y": 3,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 2,
+     "y": 1,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 4,
+     "y": 7,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 0,
+     "y": 4,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 0,
+     "y": 1,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 1,
+     "y": 7,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 1,
+     "y": 4,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 4,
+     "y": 3,
+     "hp": 2,
+     "value": 0
+    }
+   ]
+  },
+  {
+   "n": 57,
+   "moves": 40,
+   "seed": 4276,
+   "hard": 2,
+   "stars": [
+    0,
+    9,
+    15
+   ],
+   "goals": [
+    {
+     "type": "score",
+     "value": 6000
+    },
+    {
+     "type": "break",
+     "value": 6
+    }
+   ],
+   "obstacles": [
+    {
+     "kind": "stone",
+     "x": 3,
+     "y": 3,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 2,
+     "y": 7,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 4,
+     "y": 6,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 1,
+     "y": 3,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 2,
+     "y": 1,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 4,
+     "y": 1,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 1,
+     "y": 5,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 2,
+     "y": 4,
+     "hp": 3,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 0,
+     "y": 5,
+     "hp": 3,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 2,
+     "y": 2,
+     "hp": 3,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 1,
+     "y": 6,
+     "hp": 3,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 1,
+     "y": 4,
+     "hp": 3,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 4,
+     "y": 3,
+     "hp": 3,
+     "value": 0
+    }
+   ]
+  },
+  {
+   "n": 58,
+   "moves": 38,
+   "seed": 7191,
+   "hard": 0,
+   "stars": [
+    0,
+    8,
+    14
+   ],
+   "goals": [
+    {
+     "type": "tile",
+     "value": 512
+    }
+   ],
+   "obstacles": [
+    {
+     "kind": "ice",
+     "x": 4,
+     "y": 1,
+     "hp": 3,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 2,
+     "y": 2,
+     "hp": 3,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 2,
+     "y": 6,
+     "hp": 3,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 1,
+     "y": 5,
+     "hp": 3,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 3,
+     "y": 3,
+     "hp": 3,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 3,
+     "y": 6,
+     "hp": 3,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 1,
+     "y": 6,
+     "hp": 3,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 0,
+     "y": 1,
+     "hp": 3,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 4,
+     "y": 6,
+     "hp": 3,
+     "value": 0
+    },
+    {
+     "kind": "lock",
+     "x": 3,
+     "y": 7,
+     "hp": 1,
+     "value": 256
+    },
+    {
+     "kind": "lock",
+     "x": 1,
+     "y": 4,
+     "hp": 1,
+     "value": 256
+    }
+   ]
+  },
+  {
+   "n": 59,
+   "moves": 55,
+   "seed": 4392,
+   "hard": 0,
+   "stars": [
+    0,
+    12,
+    21
+   ],
+   "goals": [
+    {
+     "type": "tile",
+     "value": 1024
+    },
+    {
+     "type": "break",
+     "value": 6
+    }
+   ],
+   "obstacles": [
+    {
+     "kind": "stone",
+     "x": 2,
+     "y": 3,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 0,
+     "y": 5,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 1,
+     "y": 7,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 4,
+     "y": 7,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 4,
+     "y": 5,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 4,
+     "y": 2,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 0,
+     "y": 2,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 2,
+     "y": 7,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 1,
+     "y": 2,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 2,
+     "y": 6,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 3,
+     "y": 3,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 3,
+     "y": 7,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 3,
+     "y": 6,
+     "hp": 2,
+     "value": 0
+    }
+   ]
+  },
+  {
+   "n": 60,
+   "moves": 58,
+   "seed": 1657,
+   "hard": 3,
+   "stars": [
+    0,
+    13,
+    22
+   ],
+   "goals": [
+    {
+     "type": "tile",
+     "value": 1024
+    },
+    {
+     "type": "break",
+     "value": 10
+    }
+   ],
+   "obstacles": [
+    {
+     "kind": "stone",
+     "x": 2,
+     "y": 3,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 0,
+     "y": 6,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 4,
+     "y": 1,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 4,
+     "y": 7,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 4,
+     "y": 3,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 0,
+     "y": 3,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 2,
+     "y": 6,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 2,
+     "y": 1,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 4,
+     "y": 5,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 0,
+     "y": 1,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 1,
+     "y": 7,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 4,
+     "y": 6,
+     "hp": 3,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 2,
+     "y": 4,
+     "hp": 3,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 2,
+     "y": 5,
+     "hp": 3,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 1,
+     "y": 5,
+     "hp": 3,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 3,
+     "y": 4,
+     "hp": 3,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 4,
+     "y": 4,
+     "hp": 3,
+     "value": 0
+    },
+    {
+     "kind": "lock",
+     "x": 4,
+     "y": 2,
+     "hp": 1,
+     "value": 256
+    },
+    {
+     "kind": "lock",
+     "x": 0,
+     "y": 2,
+     "hp": 1,
+     "value": 256
+    },
+    {
+     "kind": "lock",
+     "x": 0,
+     "y": 5,
+     "hp": 1,
+     "value": 256
+    }
+   ]
+  }
+ ]
+}
