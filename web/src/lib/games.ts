@@ -29,6 +29,7 @@ export const seedGames: Game[] = [
       ar: "Color HEX لعبة ألغاز بتصميم بسيط تشحذ ذهنك ويصعب التوقف عن لعبها.",
     },
     art: "/colorhex-cover.png",
+    playStoreUrl: "https://play.google.com/store/apps/details?id=com.Taslia.ColorHex",
     color: "#FFD23F",
     privacy: { en: privacy, ar: "" },
     terms: { en: terms, ar: "" },
