@@ -16,7 +16,9 @@ type Report = {
   realPlayers: number; newRealPlayers: number; minutesPerRealPlayer: number; returnDay1: number | null; returnDay7: number | null;
   rewardedAds: number; interstitials: number; levelsWon: number; levelsLost: number; uninstalls: number;
   groups: Record<string, { users: number; devices: string[] }>; countries: [string, number][]; byDay: [string, number, number][];
-  levels: [number, number, number][] | null; play?: { crashRate: number | null; reviews: { stars: number; text: string; lang: string; version: string }[]; error?: string };
+  levels: [number, number, number][] | null;
+  admob?: { revenue: number; impressions: number; ecpm: number; byFormat: Record<string, [number, number]>; error?: string } | null;
+  play?: { crashRate: number | null; reviews: { stars: number; text: string; lang: string; version: string }[]; error?: string };
   date: string;
 };
 type Doc = { json?: string; text?: string; at?: string; syncedAt?: string };
@@ -80,6 +82,7 @@ export function Studio() {
             <Tile k="Minutes per player" v={nf.format(r.minutesPerRealPlayer)} n="average play time" />
             <Tile k="Back next day" v={r.returnDay1 == null ? "—" : `${r.returnDay1}%`} n="target 35%" judge={r.returnDay1 == null ? null : r.returnDay1 >= 35 ? "ok" : r.returnDay1 >= 20 ? "warn" : "bad"} />
             <Tile k="Back after 7 days" v={r.returnDay7 == null ? "—" : `${r.returnDay7}%`} n={r.returnDay7 == null ? "needs 7+ days of data" : "target 12%"} judge={r.returnDay7 == null ? null : r.returnDay7 >= 12 ? "ok" : r.returnDay7 >= 6 ? "warn" : "bad"} />
+            <Tile k="Ad revenue" v={r.admob && !r.admob.error ? "$" + r.admob.revenue.toFixed(2) : "—"} n={r.admob && !r.admob.error ? `${nf.format(r.admob.impressions)} ads · eCPM $${r.admob.ecpm}` : "AdMob not connected yet"} />
             <Tile k="Rewarded ads" v={nf.format(r.rewardedAds)} n={`${nf.format(r.interstitials)} interstitials`} />
             <Tile k="Crash rate" v={r.play?.crashRate == null ? "—" : `${r.play.crashRate}%`} n="Play's bad line: 1.09%" judge={r.play?.crashRate == null ? null : r.play.crashRate < 1.09 ? "ok" : "bad"} />
           </section>
