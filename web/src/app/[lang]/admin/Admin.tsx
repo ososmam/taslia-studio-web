@@ -118,6 +118,7 @@ export function Admin() {
 
   return (
     <Shell msg={msg} user={user.email ?? ""}>
+      <p><a className="btn" href="studio/">Studio dashboard →</a></p>
       <h1>Games</h1>
       {games.length === 0 && (
         <div className="empty">
@@ -139,7 +140,7 @@ export function Admin() {
   );
 }
 
-function Shell({ children, msg, user, onBack }: { children: React.ReactNode; msg?: string; user?: string; onBack?: () => void }) {
+export function Shell({ children, msg, user, onBack }: { children: React.ReactNode; msg?: string; user?: string; onBack?: () => void }) {
   return (
     <div className="admin on-paper">
       <header>

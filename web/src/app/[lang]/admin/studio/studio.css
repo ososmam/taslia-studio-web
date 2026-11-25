@@ -1,0 +1,39 @@
+/* Studio dashboard: the admin area's paper look; red / cyan / pink / yellow accents from the site. */
+.admin:has(.studio) main { max-width: 1200px; }
+.studio { display: grid; gap: 20px; }
+.st-head { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: end; justify-content: space-between; }
+.studio h1 { margin-bottom: 4px; }
+.st-sub, .st-muted { color: var(--muted); font-size: 0.95rem; }
+.st-controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.st-controls select { font: 600 1rem var(--display); padding: 10px 14px; border: 2px solid var(--line); border-radius: 99px; background: #fff; }
+.st-seg { display: inline-flex; background: #fff; border: 2px solid var(--line); border-radius: 99px; padding: 3px; }
+.st-seg button { font: 700 0.95rem var(--display); border: 0; background: none; padding: 8px 14px; border-radius: 99px; cursor: pointer; }
+.st-seg button[aria-pressed="true"] { background: var(--ink); color: var(--yellow); }
+.st-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; }
+.st-tile { background: #fff; border-radius: 20px; padding: 16px 18px; box-shadow: inset 0 0 0 2px var(--line); min-width: 0; }
+.st-k { font-size: 0.8rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); }
+.st-v { font: 800 2.2rem/1.15 var(--display); font-variant-numeric: tabular-nums; margin: 6px 0 2px; }
+.st-n { font-size: 0.85rem; color: var(--muted); }
+.st-pill { display: inline-block; vertical-align: middle; margin-inline-start: 8px; font: 700 0.72rem/1 var(--font-body), sans-serif; padding: 4px 9px; border-radius: 99px; }
+.st-pill.ok { background: #dcf5e3; color: #17793a; }
+.st-pill.warn { background: #fff1c4; color: #8a6200; }
+.st-pill.bad { background: #fde0de; color: var(--red); }
+.st-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(330px, 1fr)); gap: 16px; }
+.st-panel { background: #fff; border-radius: 22px; padding: 18px 20px; box-shadow: inset 0 0 0 2px var(--line); min-width: 0; display: grid; gap: 10px; align-content: start; }
+.st-panel.wide { grid-column: 1 / -1; }
+.st-panel h2 { font-size: 1.4rem; }
+.st-chart svg { width: 100%; height: auto; display: block; }
+.st-chart text { fill: var(--muted); font: 12px var(--font-body), sans-serif; }
+.st-tip { min-height: 1.4em; font-size: 0.85rem; color: var(--ink); }
+.st-legend { display: flex; gap: 8px; align-items: center; font-size: 0.85rem; color: var(--muted); }
+.st-legend i { display: inline-block; width: 12px; height: 12px; border-radius: 4px; margin-inline-start: 10px; }
+.st-legend i:first-child { margin-inline-start: 0; }
+.st-table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; font-size: 0.95rem; }
+.st-table th, .st-table td { text-align: start; padding: 7px 8px; border-bottom: 1px solid var(--line); }
+.st-table th { font-size: 0.8rem; color: var(--muted); font-weight: 600; }
+.st-barcell { width: 40%; }
+.st-bar { height: 10px; border-radius: 99px; background: var(--cyan); }
+.st-scroll { overflow-x: auto; }
+.st-review { border-top: 1px solid var(--line); padding-top: 8px; }
+.st-stars { color: #e0a800; letter-spacing: 1px; }
+.st-journal { white-space: pre-wrap; font: 0.85rem/1.55 ui-monospace, Consolas, monospace; max-height: 360px; overflow: auto; background: var(--paper); }
