@@ -23,10 +23,10 @@ export const seedGames: Game[] = [
   {
     slug: "colorhex",
     title: { en: "Color HEX", ar: "Color HEX" },
-    tagline: { en: "A super addictive minimal puzzle.", ar: "لغز بسيط يصعب التوقف عنه." },
+    tagline: { en: "Merge hexes. Chase giant tiles.", ar: "ادمج القطع واصنع أرقامًا عملاقة." },
     description: {
-      en: "Color HEX is a super addictive puzzle game with a minimal design that sharpens your mind.",
-      ar: "Color HEX لعبة ألغاز بتصميم بسيط تشحذ ذهنك ويصعب التوقف عن لعبها.",
+      en: "Merge hexes, chase giant tiles up to 8M and beat 80 levels across 4 chapters. New: Jungle Ruins, where vines tangle your tiles. Daily gifts, a free lucky spin, skins, and play in English or Arabic.",
+      ar: "ادمج القطع السداسية واصنع قطعًا عملاقة حتى 8M، وتجاوز 80 مرحلة في 4 فصول. جديد: أطلال الغابة، حيث تشبك الكروم قطعك. هدايا يومية وعجلة حظ مجانية وأشكال جديدة، والعب بالعربية أو الإنجليزية.",
     },
     art: "/colorhex-cover.png",
     playStoreUrl: "https://play.google.com/store/apps/details?id=com.Taslia.ColorHex",

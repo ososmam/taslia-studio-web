@@ -1,6 +1,6 @@
 {
   "game": "colorhex",
-  "version": 1,
+  "version": 2,
   "packs": [
     {
       "id": "pack-003",
@@ -8,6 +8,13 @@
       "version": 1,
       "minApp": 14,
       "sha256": "ea1c9ac421032a599f7cd066a5eee0452ba9d788072622455f02ceecec574442"
+    },
+    {
+      "id": "pack-004",
+      "file": "pack-004.json",
+      "version": 1,
+      "minApp": 18,
+      "sha256": "6b4e093883773e0ca928f2283b57d9cd93bd99021e65b9a9f9fc828f0c99c027"
     }
   ]
 }

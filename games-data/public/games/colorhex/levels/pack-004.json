@@ -1,0 +1,1920 @@
+{
+ "id": "pack-004",
+ "chapter": 4,
+ "name": "Jungle Ruins",
+ "rules": {
+  "bubbleSpreadEvery": 1,
+  "maxBubbles": 16,
+  "vineMadeCounts": true,
+  "cometContinue": 5
+ },
+ "levels": [
+  {
+   "n": 61,
+   "moves": 8,
+   "seed": 2639,
+   "hard": 0,
+   "stars": [
+    0,
+    2,
+    3
+   ],
+   "goals": [
+    {
+     "type": "vine",
+     "value": 3
+    }
+   ],
+   "obstacles": [
+    {
+     "kind": "vine",
+     "x": 0,
+     "y": 4,
+     "hp": 1,
+     "value": 8
+    },
+    {
+     "kind": "vine",
+     "x": 4,
+     "y": 1,
+     "hp": 1,
+     "value": 8
+    },
+    {
+     "kind": "vine",
+     "x": 2,
+     "y": 2,
+     "hp": 1,
+     "value": 8
+    }
+   ]
+  },
+  {
+   "n": 62,
+   "moves": 20,
+   "seed": 1751,
+   "hard": 0,
+   "stars": [
+    0,
+    4,
+    8
+   ],
+   "goals": [
+    {
+     "type": "vine",
+     "value": 4
+    },
+    {
+     "type": "tile",
+     "value": 128
+    }
+   ],
+   "obstacles": [
+    {
+     "kind": "vine",
+     "x": 0,
+     "y": 6,
+     "hp": 1,
+     "value": 8
+    },
+    {
+     "kind": "vine",
+     "x": 0,
+     "y": 2,
+     "hp": 1,
+     "value": 8
+    },
+    {
+     "kind": "vine",
+     "x": 4,
+     "y": 6,
+     "hp": 1,
+     "value": 8
+    },
+    {
+     "kind": "vine",
+     "x": 2,
+     "y": 4,
+     "hp": 1,
+     "value": 8
+    }
+   ]
+  },
+  {
+   "n": 63,
+   "moves": 9,
+   "seed": 1485,
+   "hard": 0,
+   "stars": [
+    0,
+    2,
+    3
+   ],
+   "goals": [
+    {
+     "type": "vine",
+     "value": 5
+    }
+   ],
+   "obstacles": [
+    {
+     "kind": "vine",
+     "x": 2,
+     "y": 3,
+     "hp": 1,
+     "value": 8
+    },
+    {
+     "kind": "vine",
+     "x": 0,
+     "y": 1,
+     "hp": 1,
+     "value": 8
+    },
+    {
+     "kind": "vine",
+     "x": 0,
+     "y": 4,
+     "hp": 1,
+     "value": 8
+    },
+    {
+     "kind": "vine",
+     "x": 3,
+     "y": 5,
+     "hp": 1,
+     "value": 8
+    },
+    {
+     "kind": "vine",
+     "x": 4,
+     "y": 7,
+     "hp": 1,
+     "value": 8
+    },
+    {
+     "kind": "vine",
+     "x": 1,
+     "y": 7,
+     "hp": 1,
+     "value": 8
+    }
+   ]
+  },
+  {
+   "n": 64,
+   "moves": 28,
+   "seed": 2691,
+   "hard": 0,
+   "stars": [
+    0,
+    6,
+    11
+   ],
+   "goals": [
+    {
+     "type": "tile",
+     "value": 256
+    }
+   ],
+   "obstacles": [
+    {
+     "kind": "vine",
+     "x": 4,
+     "y": 3,
+     "hp": 1,
+     "value": 16
+    },
+    {
+     "kind": "vine",
+     "x": 2,
+     "y": 6,
+     "hp": 1,
+     "value": 8
+    },
+    {
+     "kind": "vine",
+     "x": 1,
+     "y": 4,
+     "hp": 1,
+     "value": 8
+    },
+    {
+     "kind": "vine",
+     "x": 2,
+     "y": 2,
+     "hp": 1,
+     "value": 8
+    },
+    {
+     "kind": "ice",
+     "x": 1,
+     "y": 3,
+     "hp": 1,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 0,
+     "y": 4,
+     "hp": 1,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 3,
+     "y": 1,
+     "hp": 1,
+     "value": 0
+    }
+   ]
+  },
+  {
+   "n": 65,
+   "moves": 9,
+   "seed": 8204,
+   "hard": 1,
+   "stars": [
+    0,
+    2,
+    3
+   ],
+   "goals": [
+    {
+     "type": "vine",
+     "value": 6
+    },
+    {
+     "type": "break",
+     "value": 3
+    }
+   ],
+   "obstacles": [
+    {
+     "kind": "vine",
+     "x": 4,
+     "y": 3,
+     "hp": 1,
+     "value": 8
+    },
+    {
+     "kind": "vine",
+     "x": 2,
+     "y": 5,
+     "hp": 1,
+     "value": 16
+    },
+    {
+     "kind": "vine",
+     "x": 0,
+     "y": 6,
+     "hp": 1,
+     "value": 8
+    },
+    {
+     "kind": "vine",
+     "x": 4,
+     "y": 1,
+     "hp": 1,
+     "value": 8
+    },
+    {
+     "kind": "vine",
+     "x": 0,
+     "y": 3,
+     "hp": 1,
+     "value": 8
+    },
+    {
+     "kind": "vine",
+     "x": 3,
+     "y": 7,
+     "hp": 1,
+     "value": 8
+    },
+    {
+     "kind": "stone",
+     "x": 0,
+     "y": 1,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 2,
+     "y": 3,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 4,
+     "y": 5,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 2,
+     "y": 1,
+     "hp": 2,
+     "value": 0
+    }
+   ]
+  },
+  {
+   "n": 66,
+   "moves": 30,
+   "seed": 2464,
+   "hard": 0,
+   "stars": [
+    0,
+    7,
+    11
+   ],
+   "goals": [
+    {
+     "type": "score",
+     "value": 2500
+    }
+   ],
+   "obstacles": [
+    {
+     "kind": "vine",
+     "x": 4,
+     "y": 5,
+     "hp": 1,
+     "value": 16
+    },
+    {
+     "kind": "vine",
+     "x": 2,
+     "y": 4,
+     "hp": 1,
+     "value": 16
+    },
+    {
+     "kind": "vine",
+     "x": 0,
+     "y": 4,
+     "hp": 1,
+     "value": 8
+    },
+    {
+     "kind": "vine",
+     "x": 3,
+     "y": 7,
+     "hp": 1,
+     "value": 8
+    },
+    {
+     "kind": "vine",
+     "x": 4,
+     "y": 3,
+     "hp": 1,
+     "value": 16
+    },
+    {
+     "kind": "ice",
+     "x": 2,
+     "y": 2,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 3,
+     "y": 5,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 3,
+     "y": 2,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 2,
+     "y": 6,
+     "hp": 2,
+     "value": 0
+    }
+   ]
+  },
+  {
+   "n": 67,
+   "moves": 13,
+   "seed": 6071,
+   "hard": 0,
+   "stars": [
+    0,
+    3,
+    5
+   ],
+   "goals": [
+    {
+     "type": "vine",
+     "value": 6
+    }
+   ],
+   "obstacles": [
+    {
+     "kind": "vine",
+     "x": 3,
+     "y": 5,
+     "hp": 1,
+     "value": 8
+    },
+    {
+     "kind": "vine",
+     "x": 1,
+     "y": 4,
+     "hp": 1,
+     "value": 16
+    },
+    {
+     "kind": "vine",
+     "x": 0,
+     "y": 2,
+     "hp": 1,
+     "value": 16
+    },
+    {
+     "kind": "vine",
+     "x": 4,
+     "y": 2,
+     "hp": 1,
+     "value": 8
+    },
+    {
+     "kind": "vine",
+     "x": 2,
+     "y": 2,
+     "hp": 1,
+     "value": 8
+    },
+    {
+     "kind": "vine",
+     "x": 0,
+     "y": 6,
+     "hp": 1,
+     "value": 8
+    },
+    {
+     "kind": "vine",
+     "x": 2,
+     "y": 7,
+     "hp": 1,
+     "value": 16
+    },
+    {
+     "kind": "lock",
+     "x": 2,
+     "y": 1,
+     "hp": 1,
+     "value": 128
+    },
+    {
+     "kind": "lock",
+     "x": 1,
+     "y": 7,
+     "hp": 1,
+     "value": 128
+    }
+   ]
+  },
+  {
+   "n": 68,
+   "moves": 32,
+   "seed": 7920,
+   "hard": 0,
+   "stars": [
+    0,
+    7,
+    12
+   ],
+   "goals": [
+    {
+     "type": "tile",
+     "value": 256
+    },
+    {
+     "type": "vine",
+     "value": 4
+    }
+   ],
+   "obstacles": [
+    {
+     "kind": "vine",
+     "x": 2,
+     "y": 4,
+     "hp": 1,
+     "value": 8
+    },
+    {
+     "kind": "vine",
+     "x": 0,
+     "y": 7,
+     "hp": 1,
+     "value": 16
+    },
+    {
+     "kind": "vine",
+     "x": 3,
+     "y": 7,
+     "hp": 1,
+     "value": 8
+    },
+    {
+     "kind": "vine",
+     "x": 1,
+     "y": 1,
+     "hp": 1,
+     "value": 16
+    },
+    {
+     "kind": "vine",
+     "x": 4,
+     "y": 3,
+     "hp": 1,
+     "value": 8
+    },
+    {
+     "kind": "stone",
+     "x": 4,
+     "y": 1,
+     "hp": 1,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 0,
+     "y": 3,
+     "hp": 1,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 4,
+     "y": 5,
+     "hp": 1,
+     "value": 0
+    }
+   ]
+  },
+  {
+   "n": 69,
+   "moves": 8,
+   "seed": 2436,
+   "hard": 0,
+   "stars": [
+    0,
+    2,
+    3
+   ],
+   "goals": [
+    {
+     "type": "break",
+     "value": 6
+    }
+   ],
+   "obstacles": [
+    {
+     "kind": "stone",
+     "x": 0,
+     "y": 3,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 2,
+     "y": 5,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 0,
+     "y": 1,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 0,
+     "y": 5,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 2,
+     "y": 7,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 4,
+     "y": 1,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 2,
+     "y": 3,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "vine",
+     "x": 0,
+     "y": 7,
+     "hp": 1,
+     "value": 32
+    },
+    {
+     "kind": "vine",
+     "x": 4,
+     "y": 3,
+     "hp": 1,
+     "value": 32
+    },
+    {
+     "kind": "vine",
+     "x": 4,
+     "y": 5,
+     "hp": 1,
+     "value": 32
+    },
+    {
+     "kind": "vine",
+     "x": 4,
+     "y": 7,
+     "hp": 1,
+     "value": 32
+    }
+   ]
+  },
+  {
+   "n": 70,
+   "moves": 16,
+   "seed": 4279,
+   "hard": 2,
+   "stars": [
+    0,
+    4,
+    6
+   ],
+   "goals": [
+    {
+     "type": "vine",
+     "value": 8
+    },
+    {
+     "type": "tile",
+     "value": 256
+    }
+   ],
+   "obstacles": [
+    {
+     "kind": "vine",
+     "x": 1,
+     "y": 2,
+     "hp": 1,
+     "value": 16
+    },
+    {
+     "kind": "vine",
+     "x": 1,
+     "y": 7,
+     "hp": 1,
+     "value": 32
+    },
+    {
+     "kind": "vine",
+     "x": 4,
+     "y": 2,
+     "hp": 1,
+     "value": 32
+    },
+    {
+     "kind": "vine",
+     "x": 4,
+     "y": 7,
+     "hp": 1,
+     "value": 16
+    },
+    {
+     "kind": "vine",
+     "x": 0,
+     "y": 4,
+     "hp": 1,
+     "value": 32
+    },
+    {
+     "kind": "vine",
+     "x": 2,
+     "y": 4,
+     "hp": 1,
+     "value": 16
+    },
+    {
+     "kind": "vine",
+     "x": 4,
+     "y": 4,
+     "hp": 1,
+     "value": 16
+    },
+    {
+     "kind": "vine",
+     "x": 0,
+     "y": 7,
+     "hp": 1,
+     "value": 32
+    },
+    {
+     "kind": "vine",
+     "x": 1,
+     "y": 5,
+     "hp": 1,
+     "value": 16
+    },
+    {
+     "kind": "ice",
+     "x": 1,
+     "y": 4,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 3,
+     "y": 2,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 3,
+     "y": 5,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 4,
+     "y": 5,
+     "hp": 2,
+     "value": 0
+    }
+   ]
+  },
+  {
+   "n": 71,
+   "moves": 39,
+   "seed": 3321,
+   "hard": 0,
+   "stars": [
+    0,
+    9,
+    15
+   ],
+   "goals": [
+    {
+     "type": "score",
+     "value": 3500
+    }
+   ],
+   "obstacles": [
+    {
+     "kind": "vine",
+     "x": 1,
+     "y": 2,
+     "hp": 1,
+     "value": 16
+    },
+    {
+     "kind": "vine",
+     "x": 2,
+     "y": 7,
+     "hp": 1,
+     "value": 16
+    },
+    {
+     "kind": "vine",
+     "x": 3,
+     "y": 3,
+     "hp": 1,
+     "value": 16
+    },
+    {
+     "kind": "vine",
+     "x": 4,
+     "y": 5,
+     "hp": 1,
+     "value": 32
+    },
+    {
+     "kind": "vine",
+     "x": 2,
+     "y": 5,
+     "hp": 1,
+     "value": 32
+    },
+    {
+     "kind": "vine",
+     "x": 4,
+     "y": 1,
+     "hp": 1,
+     "value": 16
+    },
+    {
+     "kind": "lock",
+     "x": 3,
+     "y": 1,
+     "hp": 1,
+     "value": 128
+    },
+    {
+     "kind": "lock",
+     "x": 0,
+     "y": 6,
+     "hp": 1,
+     "value": 128
+    },
+    {
+     "kind": "ice",
+     "x": 0,
+     "y": 3,
+     "hp": 1,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 0,
+     "y": 2,
+     "hp": 1,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 0,
+     "y": 5,
+     "hp": 1,
+     "value": 0
+    }
+   ]
+  },
+  {
+   "n": 72,
+   "moves": 18,
+   "seed": 2278,
+   "hard": 0,
+   "stars": [
+    0,
+    4,
+    7
+   ],
+   "goals": [
+    {
+     "type": "vine",
+     "value": 7
+    },
+    {
+     "type": "break",
+     "value": 4
+    }
+   ],
+   "obstacles": [
+    {
+     "kind": "vine",
+     "x": 4,
+     "y": 3,
+     "hp": 1,
+     "value": 16
+    },
+    {
+     "kind": "vine",
+     "x": 2,
+     "y": 3,
+     "hp": 1,
+     "value": 32
+    },
+    {
+     "kind": "vine",
+     "x": 0,
+     "y": 2,
+     "hp": 1,
+     "value": 16
+    },
+    {
+     "kind": "vine",
+     "x": 1,
+     "y": 7,
+     "hp": 1,
+     "value": 16
+    },
+    {
+     "kind": "vine",
+     "x": 4,
+     "y": 6,
+     "hp": 1,
+     "value": 32
+    },
+    {
+     "kind": "vine",
+     "x": 2,
+     "y": 1,
+     "hp": 1,
+     "value": 32
+    },
+    {
+     "kind": "vine",
+     "x": 4,
+     "y": 1,
+     "hp": 1,
+     "value": 32
+    },
+    {
+     "kind": "vine",
+     "x": 2,
+     "y": 5,
+     "hp": 1,
+     "value": 32
+    },
+    {
+     "kind": "stone",
+     "x": 0,
+     "y": 4,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 1,
+     "y": 5,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 2,
+     "y": 7,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 2,
+     "y": 6,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 4,
+     "y": 5,
+     "hp": 2,
+     "value": 0
+    }
+   ]
+  },
+  {
+   "n": 73,
+   "moves": 40,
+   "seed": 9114,
+   "hard": 0,
+   "stars": [
+    0,
+    9,
+    15
+   ],
+   "goals": [
+    {
+     "type": "tile",
+     "value": 512
+    }
+   ],
+   "obstacles": [
+    {
+     "kind": "vine",
+     "x": 2,
+     "y": 7,
+     "hp": 1,
+     "value": 32
+    },
+    {
+     "kind": "vine",
+     "x": 3,
+     "y": 5,
+     "hp": 1,
+     "value": 16
+    },
+    {
+     "kind": "vine",
+     "x": 0,
+     "y": 1,
+     "hp": 1,
+     "value": 32
+    },
+    {
+     "kind": "vine",
+     "x": 4,
+     "y": 3,
+     "hp": 1,
+     "value": 32
+    },
+    {
+     "kind": "vine",
+     "x": 2,
+     "y": 2,
+     "hp": 1,
+     "value": 32
+    },
+    {
+     "kind": "vine",
+     "x": 1,
+     "y": 4,
+     "hp": 1,
+     "value": 32
+    },
+    {
+     "kind": "ice",
+     "x": 4,
+     "y": 1,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 1,
+     "y": 7,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 2,
+     "y": 5,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 3,
+     "y": 1,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 3,
+     "y": 7,
+     "hp": 2,
+     "value": 0
+    }
+   ]
+  },
+  {
+   "n": 74,
+   "moves": 28,
+   "seed": 8348,
+   "hard": 0,
+   "stars": [
+    0,
+    6,
+    11
+   ],
+   "goals": [
+    {
+     "type": "vine",
+     "value": 8
+    }
+   ],
+   "obstacles": [
+    {
+     "kind": "vine",
+     "x": 2,
+     "y": 5,
+     "hp": 1,
+     "value": 32
+    },
+    {
+     "kind": "vine",
+     "x": 2,
+     "y": 7,
+     "hp": 1,
+     "value": 32
+    },
+    {
+     "kind": "vine",
+     "x": 1,
+     "y": 3,
+     "hp": 1,
+     "value": 16
+    },
+    {
+     "kind": "vine",
+     "x": 2,
+     "y": 1,
+     "hp": 1,
+     "value": 32
+    },
+    {
+     "kind": "vine",
+     "x": 0,
+     "y": 6,
+     "hp": 1,
+     "value": 32
+    },
+    {
+     "kind": "vine",
+     "x": 3,
+     "y": 3,
+     "hp": 1,
+     "value": 32
+    },
+    {
+     "kind": "vine",
+     "x": 4,
+     "y": 1,
+     "hp": 1,
+     "value": 32
+    },
+    {
+     "kind": "vine",
+     "x": 0,
+     "y": 1,
+     "hp": 1,
+     "value": 32
+    },
+    {
+     "kind": "vine",
+     "x": 4,
+     "y": 6,
+     "hp": 1,
+     "value": 32
+    },
+    {
+     "kind": "vine",
+     "x": 4,
+     "y": 2,
+     "hp": 1,
+     "value": 16
+    },
+    {
+     "kind": "lock",
+     "x": 1,
+     "y": 2,
+     "hp": 1,
+     "value": 256
+    },
+    {
+     "kind": "lock",
+     "x": 3,
+     "y": 2,
+     "hp": 1,
+     "value": 256
+    }
+   ]
+  },
+  {
+   "n": 75,
+   "moves": 29,
+   "seed": 5553,
+   "hard": 1,
+   "stars": [
+    0,
+    6,
+    11
+   ],
+   "goals": [
+    {
+     "type": "tile",
+     "value": 512
+    },
+    {
+     "type": "vine",
+     "value": 6
+    }
+   ],
+   "obstacles": [
+    {
+     "kind": "vine",
+     "x": 4,
+     "y": 2,
+     "hp": 1,
+     "value": 64
+    },
+    {
+     "kind": "vine",
+     "x": 1,
+     "y": 5,
+     "hp": 1,
+     "value": 16
+    },
+    {
+     "kind": "vine",
+     "x": 0,
+     "y": 2,
+     "hp": 1,
+     "value": 16
+    },
+    {
+     "kind": "vine",
+     "x": 0,
+     "y": 7,
+     "hp": 1,
+     "value": 16
+    },
+    {
+     "kind": "vine",
+     "x": 3,
+     "y": 7,
+     "hp": 1,
+     "value": 64
+    },
+    {
+     "kind": "vine",
+     "x": 4,
+     "y": 5,
+     "hp": 1,
+     "value": 32
+    },
+    {
+     "kind": "vine",
+     "x": 2,
+     "y": 2,
+     "hp": 1,
+     "value": 32
+    },
+    {
+     "kind": "stone",
+     "x": 3,
+     "y": 4,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 0,
+     "y": 5,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 0,
+     "y": 1,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 4,
+     "y": 7,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 2,
+     "y": 4,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 4,
+     "y": 3,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 3,
+     "y": 2,
+     "hp": 2,
+     "value": 0
+    }
+   ]
+  },
+  {
+   "n": 76,
+   "moves": 52,
+   "seed": 2669,
+   "hard": 0,
+   "stars": [
+    0,
+    11,
+    20
+   ],
+   "goals": [
+    {
+     "type": "score",
+     "value": 4500
+    },
+    {
+     "type": "vine",
+     "value": 5
+    }
+   ],
+   "obstacles": [
+    {
+     "kind": "vine",
+     "x": 1,
+     "y": 2,
+     "hp": 1,
+     "value": 64
+    },
+    {
+     "kind": "vine",
+     "x": 4,
+     "y": 2,
+     "hp": 1,
+     "value": 16
+    },
+    {
+     "kind": "vine",
+     "x": 4,
+     "y": 6,
+     "hp": 1,
+     "value": 16
+    },
+    {
+     "kind": "vine",
+     "x": 2,
+     "y": 5,
+     "hp": 1,
+     "value": 64
+    },
+    {
+     "kind": "vine",
+     "x": 0,
+     "y": 4,
+     "hp": 1,
+     "value": 32
+    },
+    {
+     "kind": "vine",
+     "x": 0,
+     "y": 6,
+     "hp": 1,
+     "value": 16
+    },
+    {
+     "kind": "ice",
+     "x": 1,
+     "y": 7,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 3,
+     "y": 3,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 4,
+     "y": 3,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 3,
+     "y": 7,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 0,
+     "y": 2,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 2,
+     "y": 2,
+     "hp": 2,
+     "value": 0
+    }
+   ]
+  },
+  {
+   "n": 77,
+   "moves": 13,
+   "seed": 4965,
+   "hard": 2,
+   "stars": [
+    0,
+    3,
+    5
+   ],
+   "goals": [
+    {
+     "type": "break",
+     "value": 7
+    },
+    {
+     "type": "vine",
+     "value": 6
+    }
+   ],
+   "obstacles": [
+    {
+     "kind": "stone",
+     "x": 2,
+     "y": 7,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 0,
+     "y": 4,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 3,
+     "y": 5,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 0,
+     "y": 6,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 0,
+     "y": 1,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 4,
+     "y": 3,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 2,
+     "y": 3,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 2,
+     "y": 1,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "vine",
+     "x": 4,
+     "y": 7,
+     "hp": 1,
+     "value": 32
+    },
+    {
+     "kind": "vine",
+     "x": 4,
+     "y": 1,
+     "hp": 1,
+     "value": 16
+    },
+    {
+     "kind": "vine",
+     "x": 0,
+     "y": 3,
+     "hp": 1,
+     "value": 32
+    },
+    {
+     "kind": "vine",
+     "x": 1,
+     "y": 4,
+     "hp": 1,
+     "value": 64
+    },
+    {
+     "kind": "vine",
+     "x": 3,
+     "y": 4,
+     "hp": 1,
+     "value": 16
+    },
+    {
+     "kind": "vine",
+     "x": 1,
+     "y": 3,
+     "hp": 1,
+     "value": 16
+    },
+    {
+     "kind": "vine",
+     "x": 3,
+     "y": 6,
+     "hp": 1,
+     "value": 32
+    }
+   ]
+  },
+  {
+   "n": 78,
+   "moves": 40,
+   "seed": 7671,
+   "hard": 0,
+   "stars": [
+    0,
+    9,
+    15
+   ],
+   "goals": [
+    {
+     "type": "tile",
+     "value": 512
+    }
+   ],
+   "obstacles": [
+    {
+     "kind": "vine",
+     "x": 4,
+     "y": 1,
+     "hp": 1,
+     "value": 16
+    },
+    {
+     "kind": "vine",
+     "x": 0,
+     "y": 6,
+     "hp": 1,
+     "value": 32
+    },
+    {
+     "kind": "vine",
+     "x": 3,
+     "y": 3,
+     "hp": 1,
+     "value": 32
+    },
+    {
+     "kind": "vine",
+     "x": 0,
+     "y": 2,
+     "hp": 1,
+     "value": 64
+    },
+    {
+     "kind": "vine",
+     "x": 2,
+     "y": 1,
+     "hp": 1,
+     "value": 16
+    },
+    {
+     "kind": "vine",
+     "x": 3,
+     "y": 7,
+     "hp": 1,
+     "value": 64
+    },
+    {
+     "kind": "vine",
+     "x": 1,
+     "y": 4,
+     "hp": 1,
+     "value": 32
+    },
+    {
+     "kind": "vine",
+     "x": 3,
+     "y": 5,
+     "hp": 1,
+     "value": 64
+    },
+    {
+     "kind": "lock",
+     "x": 1,
+     "y": 7,
+     "hp": 1,
+     "value": 256
+    },
+    {
+     "kind": "lock",
+     "x": 0,
+     "y": 5,
+     "hp": 1,
+     "value": 256
+    },
+    {
+     "kind": "lock",
+     "x": 3,
+     "y": 1,
+     "hp": 1,
+     "value": 256
+    }
+   ]
+  },
+  {
+   "n": 79,
+   "moves": 22,
+   "seed": 2339,
+   "hard": 0,
+   "stars": [
+    0,
+    5,
+    8
+   ],
+   "goals": [
+    {
+     "type": "vine",
+     "value": 10
+    }
+   ],
+   "obstacles": [
+    {
+     "kind": "vine",
+     "x": 1,
+     "y": 5,
+     "hp": 1,
+     "value": 64
+    },
+    {
+     "kind": "vine",
+     "x": 1,
+     "y": 2,
+     "hp": 1,
+     "value": 16
+    },
+    {
+     "kind": "vine",
+     "x": 4,
+     "y": 7,
+     "hp": 1,
+     "value": 32
+    },
+    {
+     "kind": "vine",
+     "x": 0,
+     "y": 7,
+     "hp": 1,
+     "value": 64
+    },
+    {
+     "kind": "vine",
+     "x": 4,
+     "y": 4,
+     "hp": 1,
+     "value": 16
+    },
+    {
+     "kind": "vine",
+     "x": 4,
+     "y": 1,
+     "hp": 1,
+     "value": 64
+    },
+    {
+     "kind": "vine",
+     "x": 2,
+     "y": 7,
+     "hp": 1,
+     "value": 32
+    },
+    {
+     "kind": "vine",
+     "x": 4,
+     "y": 2,
+     "hp": 1,
+     "value": 64
+    },
+    {
+     "kind": "vine",
+     "x": 3,
+     "y": 4,
+     "hp": 1,
+     "value": 16
+    },
+    {
+     "kind": "vine",
+     "x": 0,
+     "y": 1,
+     "hp": 1,
+     "value": 16
+    },
+    {
+     "kind": "vine",
+     "x": 1,
+     "y": 1,
+     "hp": 1,
+     "value": 64
+    },
+    {
+     "kind": "ice",
+     "x": 1,
+     "y": 7,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 0,
+     "y": 6,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 0,
+     "y": 4,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 1,
+     "y": 6,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 4,
+     "y": 5,
+     "hp": 2,
+     "value": 0
+    }
+   ]
+  },
+  {
+   "n": 80,
+   "moves": 54,
+   "seed": 2312,
+   "hard": 3,
+   "stars": [
+    0,
+    12,
+    21
+   ],
+   "goals": [
+    {
+     "type": "tile",
+     "value": 1024
+    },
+    {
+     "type": "vine",
+     "value": 8
+    }
+   ],
+   "obstacles": [
+    {
+     "kind": "vine",
+     "x": 3,
+     "y": 7,
+     "hp": 1,
+     "value": 64
+    },
+    {
+     "kind": "vine",
+     "x": 3,
+     "y": 1,
+     "hp": 1,
+     "value": 64
+    },
+    {
+     "kind": "vine",
+     "x": 1,
+     "y": 2,
+     "hp": 1,
+     "value": 64
+    },
+    {
+     "kind": "vine",
+     "x": 0,
+     "y": 6,
+     "hp": 1,
+     "value": 32
+    },
+    {
+     "kind": "vine",
+     "x": 3,
+     "y": 3,
+     "hp": 1,
+     "value": 16
+    },
+    {
+     "kind": "vine",
+     "x": 1,
+     "y": 4,
+     "hp": 1,
+     "value": 32
+    },
+    {
+     "kind": "vine",
+     "x": 3,
+     "y": 5,
+     "hp": 1,
+     "value": 64
+    },
+    {
+     "kind": "vine",
+     "x": 2,
+     "y": 2,
+     "hp": 1,
+     "value": 64
+    },
+    {
+     "kind": "vine",
+     "x": 1,
+     "y": 5,
+     "hp": 1,
+     "value": 16
+    },
+    {
+     "kind": "stone",
+     "x": 2,
+     "y": 1,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 3,
+     "y": 4,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 3,
+     "y": 6,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 1,
+     "y": 3,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "stone",
+     "x": 4,
+     "y": 1,
+     "hp": 2,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 4,
+     "y": 3,
+     "hp": 3,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 1,
+     "y": 7,
+     "hp": 3,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 2,
+     "y": 3,
+     "hp": 3,
+     "value": 0
+    },
+    {
+     "kind": "ice",
+     "x": 2,
+     "y": 5,
+     "hp": 3,
+     "value": 0
+    }
+   ]
+  }
+ ]
+}
