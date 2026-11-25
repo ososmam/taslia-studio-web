@@ -37,3 +37,6 @@
 .st-review { border-top: 1px solid var(--line); padding-top: 8px; }
 .st-stars { color: #e0a800; letter-spacing: 1px; }
 .st-journal { white-space: pre-wrap; font: 0.85rem/1.55 ui-monospace, Consolas, monospace; max-height: 360px; overflow: auto; background: var(--paper); }
+.st-alerts { background: #fde0de; color: var(--ink); border-radius: 18px; padding: 14px 18px; box-shadow: inset 0 0 0 2px var(--red); }
+.st-alerts strong { color: var(--red); }
+.st-alerts ul { margin: 6px 0 0; padding-inline-start: 20px; }

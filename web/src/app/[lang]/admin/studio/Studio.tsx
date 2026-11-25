@@ -18,6 +18,7 @@ type Report = {
   groups: Record<string, { users: number; devices: string[] }>; countries: [string, number][]; byDay: [string, number, number][];
   levels: [number, number, number][] | null;
   admob?: { revenue: number; impressions: number; ecpm: number; byFormat: Record<string, [number, number]>; error?: string } | null;
+  arpdau?: number | null; revenuePerNewPlayer?: number | null; sources?: [string, number][];
   play?: { crashRate: number | null; reviews: { stars: number; text: string; lang: string; version: string }[]; error?: string };
   date: string;
 };
@@ -49,6 +50,7 @@ export function Studio() {
   const hist = useDoc(gid && `${gid}-history`, allowed);
   const lev = useDoc(gid && `${gid}-levels`, allowed);
   const journal = useDoc("journal", allowed);
+  const alerts = parse<string[]>(useDoc("alerts", allowed)) ?? [];
   const r = parse<Report>(live);
   const history = parse<Report[]>(hist) ?? [];
   const advice = parse<{ level: number; action: string; add: number }[]>(lev) ?? [];
@@ -75,6 +77,7 @@ export function Studio() {
           </div>
         </div>
 
+        {alerts.length > 0 && <div className="st-alerts" role="alert"><strong>Needs attention</strong><ul>{alerts.map((a) => <li key={a}>{a}</li>)}</ul></div>}
         {meta === null && <p className="msg">No data yet. Run <code>python sync.py</code> in the studio-manager folder.</p>}
         {r && <>
           <section className="st-tiles" aria-label="Key numbers">
@@ -83,6 +86,7 @@ export function Studio() {
             <Tile k="Back next day" v={r.returnDay1 == null ? "—" : `${r.returnDay1}%`} n="target 35%" judge={r.returnDay1 == null ? null : r.returnDay1 >= 35 ? "ok" : r.returnDay1 >= 20 ? "warn" : "bad"} />
             <Tile k="Back after 7 days" v={r.returnDay7 == null ? "—" : `${r.returnDay7}%`} n={r.returnDay7 == null ? "needs 7+ days of data" : "target 12%"} judge={r.returnDay7 == null ? null : r.returnDay7 >= 12 ? "ok" : r.returnDay7 >= 6 ? "warn" : "bad"} />
             <Tile k="Ad revenue" v={r.admob && !r.admob.error ? "$" + r.admob.revenue.toFixed(2) : "—"} n={r.admob && !r.admob.error ? `${nf.format(r.admob.impressions)} ads · eCPM $${r.admob.ecpm}` : "AdMob not connected yet"} />
+            <Tile k="Revenue per daily player" v={r.arpdau == null ? "—" : "$" + r.arpdau.toFixed(3)} n={r.revenuePerNewPlayer == null ? "ARPDAU" : `$${r.revenuePerNewPlayer.toFixed(3)} per new player so far`} />
             <Tile k="Rewarded ads" v={nf.format(r.rewardedAds)} n={`${nf.format(r.interstitials)} interstitials`} />
             <Tile k="Crash rate" v={r.play?.crashRate == null ? "—" : `${r.play.crashRate}%`} n="Play's bad line: 1.09%" judge={r.play?.crashRate == null ? null : r.play.crashRate < 1.09 ? "ok" : "bad"} />
           </section>
@@ -94,6 +98,10 @@ export function Studio() {
             </Panel>
             <Panel title="Who played">
               <Bars rows={Object.entries(r.groups).map(([k, g]) => [({ players: "Real players", you: "You", friends: "Friends", test: "Test devices" } as Record<string, string>)[k] ?? k, g.users, g.devices.join(", ")])} />
+            </Panel>
+            <Panel title="Where new players came from">
+              <Bars rows={(r.sources ?? []).map(([s, n]) => [s.replace("(direct) / (none)", "Direct / unknown").replace("google-play / organic", "Google Play search"), n])} />
+              <p className="st-muted">Tagged links (studio-manager/links.py) show each post, group and ad here.</p>
             </Panel>
             <Panel title="Countries"><Bars rows={r.countries.map(([c, u]) => [c === "(not set)" ? "Unknown" : c, u])} /></Panel>
             <Panel title="Levels">
