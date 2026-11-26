@@ -15,6 +15,13 @@
       "version": 1,
       "minApp": 18,
       "sha256": "6b4e093883773e0ca928f2283b57d9cd93bd99021e65b9a9f9fc828f0c99c027"
+    },
+    {
+      "id": "pack-005",
+      "file": "pack-005.json",
+      "version": 1,
+      "minApp": 18,
+      "sha256": "c439e9420bc459a30e21c8364f5c10ee820b2ea35710fd3fc10244eb7810015b"
     }
   ]
 }
