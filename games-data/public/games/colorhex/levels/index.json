@@ -18,10 +18,10 @@
     },
     {
       "id": "pack-005",
-      "file": "pack-005.json",
-      "version": 1,
+      "file": "pack-005-v2.json",
+      "version": 2,
       "minApp": 18,
-      "sha256": "c439e9420bc459a30e21c8364f5c10ee820b2ea35710fd3fc10244eb7810015b"
+      "sha256": "77ef6674e1ef72f93735a4ebd11f6942caacaf8a9b113095145eb05cb5c56b00"
     }
   ]
 }
