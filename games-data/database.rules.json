@@ -1,0 +1,14 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "replays": {
+      "colorhex": {
+        "$id": {
+          ".write": "!data.exists()",
+          ".validate": "newData.hasChildren(['level','outcome','moves']) && newData.child('moves').isString() && newData.child('moves').val().length < 4000"
+        }
+      }
+    }
+  }
+}
