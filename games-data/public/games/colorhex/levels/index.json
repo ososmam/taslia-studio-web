@@ -4,17 +4,17 @@
   "packs": [
     {
       "id": "pack-003",
-      "file": "pack-003.json",
-      "version": 1,
+      "file": "pack-003-v2.json",
+      "version": 2,
       "minApp": 14,
-      "sha256": "ea1c9ac421032a599f7cd066a5eee0452ba9d788072622455f02ceecec574442"
+      "sha256": "3150f7e661be3cdf6ac177d70266902c013d8d1971b7ab7f3e02b0c53a100608"
     },
     {
       "id": "pack-004",
-      "file": "pack-004.json",
-      "version": 1,
+      "file": "pack-004-v2.json",
+      "version": 2,
       "minApp": 18,
-      "sha256": "6b4e093883773e0ca928f2283b57d9cd93bd99021e65b9a9f9fc828f0c99c027"
+      "sha256": "626cc8e2c5a6b10d33f56e2c3e81f7598394113acfff543e152bc45e367e693a"
     },
     {
       "id": "pack-005",
