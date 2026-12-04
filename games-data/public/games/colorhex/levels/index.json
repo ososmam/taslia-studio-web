@@ -1,13 +1,13 @@
 {
   "game": "colorhex",
-  "version": 2,
+  "version": 3,
   "packs": [
     {
       "id": "pack-003",
-      "file": "pack-003-v2.json",
-      "version": 2,
+      "file": "pack-003-v3.json",
+      "version": 3,
       "minApp": 14,
-      "sha256": "3150f7e661be3cdf6ac177d70266902c013d8d1971b7ab7f3e02b0c53a100608"
+      "sha256": "ab5449331b15fcc663fc766caa16a194eebf41c300bf6cacc33f576d866232e7"
     },
     {
       "id": "pack-004",
@@ -18,10 +18,10 @@
     },
     {
       "id": "pack-005",
-      "file": "pack-005-v2.json",
-      "version": 2,
+      "file": "pack-005-v3.json",
+      "version": 3,
       "minApp": 18,
-      "sha256": "77ef6674e1ef72f93735a4ebd11f6942caacaf8a9b113095145eb05cb5c56b00"
+      "sha256": "1cd8e7dbef201c8ea6ce095736342d37365ba229444488f7137656e731ad2c0e"
     }
   ]
 }
